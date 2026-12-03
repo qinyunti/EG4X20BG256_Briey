@@ -1,0 +1,273 @@
+============================================================
+   TD Release_2026.2
+   Copyright (c) 2012-2026 Anlogic Inc.
+   Executable = C:/Anlogic/TD_Release_2026.2.210.850/bin/run.exe
+   Build number = 6.2.3.210850
+   Built at =   11:35:58 Aug 19 2026
+   Run by =     qinyu
+   Run Date =   Wed Dec  2 23:08:18 2026
+
+   Run on =     LHJ
+============================================================
+RUN-1002 : start command "import_device eagle_20.db -package EG4X20BG256"
+RUN-1001 : Using default speed grade: NA
+ARC-1001 : Device Initialization.
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :            OPTION            |          IO          |   SETTING   
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :   cso_b/cclk/mosi/miso/dout  |  T3/R11/T10/P10/M14  |    gpio    
+ARC-1001 :             done             |         P13          |    gpio    
+ARC-1001 :           program_b          |          T2          |  dedicate  
+ARC-1001 :        tdi/tms/tck/tdo       |   C12/A15/C14/E14    |  dedicate  
+ARC-1001 : ------------------------------------------------------------------
+ARC-1004 : Device setting, marked 5 dedicate IOs in total.
+RUN-1002 : start command "set_param flow ooc_flow on"
+RUN-1002 : start command "read_verilog -file debug_hub_wrapper.sv"
+HDL-1007 : analyze verilog file debug_hub_wrapper.sv
+HDL-1007 : analyze verilog file C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv
+Copyright (c) 1998-2019 The OpenSSL Project.  All rights reserved.
+This product includes software developed by the OpenSSL Project
+for use in the OpenSSL Toolkit (http://www.openssl.org/)
+Copyright (C) 1995-1998 Eric Young (eay@cryptsoft.com)
+All rights reserved.
+This product includes cryptographic software written by Eric Young (eay@cryptsoft.com)
+HDL-1007 : back to file 'C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv' in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(1)
+HDL-1007 : elaborate module slave_debug_hub in debug_hub_wrapper.sv(1)
+HDL-1007 : elaborate module ** in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(4)
+HDL-1007 : elaborate module ** in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(392)
+HDL-1007 : elaborate module ** in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(750)
+HDL-1007 : elaborate module ** in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(667)
+HDL-1007 : elaborate module ** in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(828)
+HDL-1007 : elaborate module ** in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(286)
+HDL-1007 : elaborate module AL_MAP_LUT1(INIT=2'b01,EQN="(~A)") in C:\Anlogic\TD_Release_2026.2.210.850\arch/al_lmacro.v(60)
+HDL-1007 : elaborate module ** in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(908)
+HDL-1200 : Current top model is slave_debug_hub
+HDL-1100 : Inferred 0 RAMs.
+RUN-1002 : start command "optimize_rtl"
+RUN-1001 : Open license file C:\Anlogic\TD_Release_2026.2.210.850\license/Anlogic.lic
+SYN-1001 : Stage 1 | Optimize RTL
+SYN-1001 : Stage 1.1 | Check Design Sanity
+SYN-5014 WARNING: Port "jtdi" in model chip_watcher01_tap(LUT1_NUM=8) is either unconnected or has no load.
+SYN-1001 : End Stage 1.1 | Check Design Sanity; Time: 0.006831s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 96, reserved = 103, peak = 96;
+
+SYN-1079 : finish stage Check Design Sanity. Total instances: 1071, Total nets: 2573.
+
+SYN-1001 : Stage 1.2 | Initialize Design
+SYN-1001 : End Stage 1.2 | Initialize Design; Time: 0.031385s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (99.6%); Memory(MB): used = 96, reserved = 103, peak = 96;
+
+SYN-1079 : finish stage Initialize Design. Total instances: 159, Total nets: 1579.
+
+SYN-1001 : Stage 1.3 | Flatten Module
+SYN-1011 : Flatten model slave_debug_hub
+SYN-1001 : End Stage 1.3 | Flatten Module; Time: 0.020007s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (156.2%); Memory(MB): used = 97, reserved = 103, peak = 97;
+
+SYN-1079 : finish stage Flatten Module. Total instances: 173, Total nets: 1117.
+
+SYN-1001 : Stage 1.4 | Uniform Instance
+SYN-1001 : End Stage 1.4 | Uniform Instance; Time: 0.019503s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (80.1%); Memory(MB): used = 97, reserved = 103, peak = 97;
+
+SYN-1079 : finish stage Uniform Instance. Total instances: 170, Total nets: 1114.
+
+SYN-1001 : Stage 1.5 | Optimize Design
+SYN-1032 : 1112/2 useful/useless nets, 168/2 useful/useless insts
+SYN-1016 : Merged 12 instances.
+SYN-1001 : End Stage 1.5 | Optimize Design; Time: 0.140512s wall, 0.140625s user + 0.000000s system = 0.140625s CPU (100.1%); Memory(MB): used = 97, reserved = 102, peak = 99;
+
+SYN-1079 : finish stage Optimize Design. Total instances: 632, Total nets: 672.
+
+SYN-1001 : Stage 1.6 | Optimize Iteratively
+TMR-1042 : Timing analysis accelerates with 8 threads.
+SYN-1014 : Optimize round 1
+SYN-1015 : Optimize round 1, 299 better
+SYN-1014 : Optimize round 2
+SYN-1015 : Optimize round 2, 0 better
+SYN-3010 : Optimized 4 DFF(s)
+SYN-1014 : Optimize round 1
+SYN-1015 : Optimize round 1, 10 better
+SYN-1014 : Optimize round 2
+SYN-1015 : Optimize round 2, 0 better
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$slave_rst_sync1_reg" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$slave_rst_sync2_reg" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/U_tap/rst_ff0_reg" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/U_tap/rst_ff1_reg" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$U_register_k/ctrl_sel_cnt_reg[1]" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$U_register_k/ctrl_sel_cnt_reg[2]" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$U_register_k/stat_sel_cnt_reg[1]" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$U_register_k/stat_sel_cnt_reg[2]" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-1001 : End Stage 1.6 | Optimize Iteratively; Time: 0.712715s wall, 0.750000s user + 0.109375s system = 0.859375s CPU (120.6%); Memory(MB): used = 98, reserved = 94, peak = 111;
+
+SYN-1079 : finish stage Optimize Iteratively. Total instances: 622, Total nets: 660.
+
+SYN-1001 : Stage 1.7 | Check Design
+SYN-1001 : End Stage 1.7 | Check Design; Time: 0.000537s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 98, reserved = 94, peak = 111;
+
+SYN-1079 : finish stage Check Design. Total instances: 622, Total nets: 660.
+
+SYN-1001 : End Stage 1 | Optimize RTL; Time: 0.998713s wall, 0.984375s user + 0.109375s system = 1.093750s CPU (109.5%); Memory(MB): used = 98, reserved = 94, peak = 111;
+
+SYN-1079 : finish stage Optimize RTL. Total instances: 622, Total nets: 660.
+
+RUN-1003 : finish command "optimize_rtl" in  1.043021s wall, 1.031250s user + 0.109375s system = 1.140625s CPU (109.4%)
+
+RUN-1004 : used memory is 98 MB, reserved memory is 94 MB, peak memory is 111 MB
+RUN-1002 : start command "map_macro"
+SYN-1001 : Stage 2 | Map Reg
+SYN-1001 : End Stage 2 | Map Reg; Time: 0.014377s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 98, reserved = 94, peak = 111;
+
+SYN-1079 : finish stage Map Reg. Total instances: 622, Total nets: 660.
+
+SYN-1001 : Stage 3 | Map IO
+SYN-2001 : Map 0 IOs to PADs of model 'slave_debug_hub'
+SYN-1001 : End Stage 3 | Map IO; Time: 0.001991s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 98, reserved = 94, peak = 111;
+
+SYN-1001 : Stage 4 | Map Macro
+RUN-1002 : start command "update_pll_param -module slave_debug_hub"
+SYN-2501 : Processed 0 LOGIC_BUF instances.
+SYN-2571 : Optimize during map_dsp, 0 better
+SYN-1001 : Throwback 31 control mux instances
+SYN-2501 : Optimize round 1
+SYN-2501 : Optimize round 1, 40 better
+SYN-2501 : Optimize round 2
+SYN-2501 : Optimize round 2, 0 better
+SYN-2501 : Optimize round 1
+SYN-2501 : Optimize round 1, 0 better
+SYN-2501 : Map 2 macro adder(s)
+SYN-1016 : Merged 8 instances.
+SYN-1001 : End Stage 4 | Map Macro; Time: 0.127214s wall, 0.125000s user + 0.000000s system = 0.125000s CPU (98.3%); Memory(MB): used = 101, reserved = 98, peak = 111;
+
+SYN-1079 : finish stage Map Macro. Total instances: 692, Total nets: 730.
+
+RUN-1002 : start command "map"
+SYN-1001 : Stage 5 | Map Gate
+SYN-3001 : Start LUT mapping ...
+RUN-1002 : start command "set_param gate xmapper on"
+SYN-3001 : Collect 124 PIs, 86 POs (no timing constraint), 205 logic instances for mapping process
+SYN-2581 : Mapping with K=5, #lut = 100 (3.37), #lev = 2 (1.52), #crit_level = 0, #edge = 337 (#lut includes 0 mux41)
+SYN-3001 : End LUT mapping;  3.807317s wall, 3.593750s user + 0.140625s system = 3.734375s CPU (98.1%)
+
+SYN-1001 : End Stage 5 | Map Gate; Time: 3.807705s wall, 3.593750s user + 0.140625s system = 3.734375s CPU (98.1%); Memory(MB): used = 195, reserved = 180, peak = 195;
+
+RUN-1003 : finish command "map" in  3.807969s wall, 3.593750s user + 0.140625s system = 3.734375s CPU (98.1%)
+
+RUN-1004 : used memory is 195 MB, reserved memory is 180 MB, peak memory is 195 MB
+RUN-1002 : start command "pack"
+SYN-1001 : Packing model "slave_debug_hub" ...
+SYN-4010 : Pack lib has 59 rtl pack models with 26 top pack blocks
+SYN-1014 : Optimize round 1
+SYN-1015 : Optimize round 1, 0 better
+SYN-4002 : Packing 479 DFF/LATCH to SEQ ...
+SYN-4009 : Pack 0 carry chain into lslice
+SYN-4007 : Packing 0 adder to BLE ...
+SYN-4008 : Packed 0 adder and 0 SEQ to BLE.
+SYN-4007 : Packing 0 gate4 to BLE ...
+SYN-4008 : Packed 0 gate4 and 0 SEQ to BLE.
+RUN-1002 : start command "report_qor -step gate -file gate.qor"
+RUN-1002 : start command "start_timer"
+TMR-2502 : Net delay update with mode: Synthesized
+TMR-1042 : Timing analysis accelerates with 8 threads.
+-----------------------------------------------------------
+| QoR metrics               |         value               |
+-----------------------------------------------------------
+| Timing                    |                             |
+|     Setup WNS             |         8087                |
+|     Setup TNS             |            0                |
+|     Num of violated S-EP  |            0                |
+-----------------------------------------------------------
+| Utilization               |                             |
+|     #registers            |          479                |
+|     #luts                 |          107                |
+|     #lut1                 |            8                |
+|     #lut1(~A)             |            0                |
+|     #slices               |            0                |
+|     slices percentage     |        0.00%                |
+|     #RAMs                 |            0                |
+|     #DSPs                 |            0                |
+|     #f7mux                |        0.00%                |
+|     #MACROs               |            0                |
+|     #insts in MACRO       |            0                |
+-----------------------------------------------------------
+| kept_net                  |                             |
+|     #syn_keep             |            0                |
+|     #keep_hier            |            0                |
+|     #dont_touch           |            0                |
+|     #mark_debug           |            0                |
+|     #max_fanout_keep      |            0                |
+|     #async_reg            |            0                |
+-----------------------------------------------------------
+| Top 1% datanet fanout#    |        14.67                |
+| dff(single fanout)->dff   |          196                |
+| dff(single fanout)->dram  |            0                |
+-----------------------------------------------------------
+| Over-quota path num*      |                             |
+|     Total Number          |            0                |
+|     Total Level Slack     |            0                |
+|     Worst Level Slack     |            8                |
+-----------------------------------------------------------
+| Rent**                    |                             |
+-----------------------------------------------------------
+Note*: Over-quota path shows the over-path-level-threshold path number of each clock.
+       The clock will not be shown if no path is with path level over the threshold.
+       The threshold is defined as worst path_margin / 1000ps.
+Note**: Rent shows the rent exponent value of the modules whose rent value exceeds the threshold.
+        Only modules under top are reported, and the threshold is defined as 0.7.
+
+Logic Level Distribution
+------------------------------------------------------------
+  Clock        |  Period            |  0    |  1    |  2
+------------------------------------------------------------
+  DeriveClock  |  20.000ns (50MHz)  |  908  |  282  |  104
+------------------------------------------------------------
+Note: The table count the worst 100000 paths, each endpoint count only one time.(1294 paths analyzed)
+
+Hierarchical Rent Exponent Report
++--------------------------------------------------------+
+|Inst     |Model  |Rent     |Cell     |Pin     |Term     |
++--------------------------------------------------------+
++--------------------------------------------------------+
+Note: Cell represents total number of cells inside module; Pin represents total number of pins
+      which have net connection inside module; Term represents total number of PIs and POs of module.
+      Rent represents the relationship between number of terms and number of cells in module.
+      A module with higher rent corresponds to highly connected logic and strong connectivity with others.
+Report gate stage QoR done.
+
+RUN-1002 : start command "report_area -file slave_debug_hub_gate.area"
+RUN-1001 : standard
+***Report Model: slave_debug_hub Device: EG4X20BG256***
+
+IO Statistics
+#IO                       120   out of    188   63.83%
+  #input                   34
+  #output                  86
+  #inout                    0
+
+LUT Statistics
+#Total_luts               107
+  #lut4                    80
+  #lut5                    27
+  #lut6                     0
+  #lut5_mx41                0
+  #lut4_alu1b               0
+
+Utilization Statistics
+#lut                      107   out of  19600    0.55%
+#reg                      479   out of  19600    2.44%
+#bram                       0   out of     64    0.00%
+  #bram9k                   0
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        0   out of     29    0.00%
+#pad                        0   out of    188    0.00%
+#pll                        0   out of      4    0.00%
+#gclk                       0   out of     16    0.00%
+#csb                        0   out of      2    0.00%
+
+RUN-1002 : start command "export_db -mode ooc slave_debug_hub_ooc.db"
+RUN-1001 : Exported /
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models

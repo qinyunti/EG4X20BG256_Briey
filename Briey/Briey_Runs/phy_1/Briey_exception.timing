@@ -1,0 +1,1394 @@
+Created by          : Tang Dynasty Release_2026.2
+                    : Copyright (c) 2012-2026 Anlogic Inc.
+Generated           : Wed Dec  2 23:10:15 2026
+
+Top Model           : top
+Device              : EG4X20BG256
+Speed               : NA
+STA coverage        : 99.97%
+Constraint File     : E:/work/EG4X20BG256/proj/Briey/Briey.sdc;
+Confidence          : Routed
+Check Corner        : Both (Slow and Fast)
+CRPR Enabled        : Yes
+Report Scheme       : 10 end point(s) per path group, 1 path(s) per end point
+
+
+Check Status
+-------------
+
+Corner   | Max      Min     
+------------------------------------
+Slow     | yes      yes     
+Fast     | yes      yes     
+
+MCP/SMD Summary
+--------------------
+
+		Max Check
+		--------------------
+		     Total    Dominated     Shadowed      Ignored   Constraint
+		        58           58            0            0   set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_ctrl_k/bus_data_r_aclk[*]}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_ctrl_k/bus_data_r_bclk[*]}] -datapath_only 2
+		        24           24            0            0   set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_stat_k/bus_data_r_bclk[*]}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_stat_k/bus_data_r_aclk[*]}] -datapath_only 2
+		         2            2            0            0   set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/req_aclk*}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/req_sync1_bclk*}] -datapath_only 2
+		         2            2            0            0   set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/ack_bclk*}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/ack_sync1_aclk*}] -datapath_only 2
+
+		Min Check
+		--------------------
+		     Total    Dominated     Shadowed      Ignored   Constraint
+
+Status of timing exceptions
+--------------------------------------------------
+
+MCP/SMD Details
+--------------------
+
+
+Constraint     :   set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_ctrl_k/bus_data_r_aclk[*]}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_ctrl_k/bus_data_r_bclk[*]}] -datapath_only 2
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :           58
+Dominated      :           58,        100.0%
+
+
+Constraint     :   set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_stat_k/bus_data_r_bclk[*]}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_stat_k/bus_data_r_aclk[*]}] -datapath_only 2
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :           24
+Dominated      :           24,        100.0%
+
+
+Constraint     :   set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/req_aclk*}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/req_sync1_bclk*}] -datapath_only 2
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :            2
+Dominated      :            2,        100.0%
+
+
+Constraint     :   set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/ack_bclk*}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/ack_sync1_aclk*}] -datapath_only 2
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :            2
+Dominated      :            2,        100.0%
+
+
+Details on timing exceptions
+--------------------------------------------------
+
+Timing details for constraint:
+	set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_ctrl_k/bus_data_r_aclk[*]}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_ctrl_k/bus_data_r_bclk[*]}] -datapath_only 2
+--------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     
+set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_ctrl_k/bus_data_r_aclk[*]}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_ctrl_k/bus_data_r_bclk[*]}] -datapath_only 2
+
+Type           :     SMD
+
+Statistics:
+Max            : SWNS      0.538ns, STNS      0.000ns,         0 Viol Endpoints,        58 Total Endpoints
+Min            : HWNS      0.000ns, HTNS      0.000ns,         0 Viol Endpoints,         0 Total Endpoints
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 0.538ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[79]_syn_4.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[78]_syn_4.mi[0] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.346ns (cell 0.289ns (21%), net 1.057ns (79%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[79]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x033y041z3          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[79]_syn_4.q[0]
+net (fo=1)                              1.057          1.203          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[78],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[78]_syn_4.mi[0]
+reg                 x034y041z1          0.143    r     1.346          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[78],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.346               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[78]_syn_4.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.538               
+
+Slack               : 0.572ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[64]_syn_3.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[64]_syn_3.mi[1] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.312ns (cell 0.289ns (22%), net 1.023ns (78%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[64]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x036y044z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[64]_syn_3.q[1]
+net (fo=1)                              1.023          1.169          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[64],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[64]_syn_3.mi[1]
+reg                 x034y044z1          0.143    r     1.312          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[64],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.312               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[64]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.572               
+
+Slack               : 0.685ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[7]_syn_3.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[7]_syn_3.mi[0] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.199ns (cell 0.289ns (24%), net 0.910ns (76%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[7]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y048z2          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[7]_syn_3.q[0]
+net (fo=1)                              0.910          1.056          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[8],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[7]_syn_3.mi[0]
+reg                 x029y048z1          0.143    r     1.199          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[8],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.199               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[7]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.685               
+
+Slack               : 0.685ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[11]_syn_3.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[11]_syn_3.mi[1] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.199ns (cell 0.289ns (24%), net 0.910ns (76%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[11]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x028y048z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[11]_syn_3.q[1]
+net (fo=1)                              0.910          1.056          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[11],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[11]_syn_3.mi[1]
+reg                 x028y048z2          0.143    r     1.199          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[11],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.199               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[11]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.685               
+
+Slack               : 0.685ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[29]_syn_3.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[29]_syn_3.mi[0] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.199ns (cell 0.289ns (24%), net 0.910ns (76%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[29]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y050z2          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[29]_syn_3.q[0]
+net (fo=1)                              0.910          1.056          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[36],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[29]_syn_3.mi[0]
+reg                 x029y050z1          0.143    r     1.199          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[36],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.199               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[29]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.685               
+
+Slack               : 0.685ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[44]_syn_3.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[44]_syn_3.mi[1] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.199ns (cell 0.289ns (24%), net 0.910ns (76%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[44]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x036y054z0          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[44]_syn_3.q[1]
+net (fo=1)                              0.910          1.056          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[44],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[44]_syn_3.mi[1]
+reg                 x036y054z2          0.143    r     1.199          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[44],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.199               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[44]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.685               
+
+Slack               : 0.685ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[60]_syn_3.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[60]_syn_4.mi[0] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.199ns (cell 0.289ns (24%), net 0.910ns (76%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[60]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x038y046z2          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[60]_syn_3.q[1]
+net (fo=1)                              0.910          1.056          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[60],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[60]_syn_4.mi[0]
+reg                 x038y046z0          0.143    r     1.199          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[60],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.199               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[60]_syn_4.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.685               
+
+Slack               : 0.725ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[79]_syn_4.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[79]_syn_4.mi[0] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.159ns (cell 0.289ns (24%), net 0.870ns (76%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[79]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x033y041z3          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[79]_syn_4.q[1]
+net (fo=1)                              0.870          1.016          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[79],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[79]_syn_4.mi[0]
+reg                 x033y041z1          0.143    r     1.159          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[79],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.159               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[79]_syn_4.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.725               
+
+Slack               : 0.838ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[20]_syn_4.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[13]_syn_4.mi[1] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.046ns (cell 0.289ns (27%), net 0.757ns (73%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[20]_syn_4.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x030y045z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[20]_syn_4.q[0]
+net (fo=1)                              0.757          0.903          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[13],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[13]_syn_4.mi[1]
+reg                 x029y045z3          0.143    r     1.046          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[13],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.046               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[13]_syn_4.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.838               
+
+Slack               : 0.838ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[12]_syn_3.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[25]_syn_4.mi[0] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 1.046ns (cell 0.289ns (27%), net 0.757ns (73%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[12]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y046z3          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[12]_syn_3.q[0]
+net (fo=1)                              0.757          0.903          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_aclk[12],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[25]_syn_4.mi[0]
+reg                 x028y046z3          0.143    r     1.046          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk[12],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.046               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/bus_data_r_bclk_reg[25]_syn_4.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.838               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+
+
+Timing details for constraint:
+	set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_stat_k/bus_data_r_bclk[*]}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_stat_k/bus_data_r_aclk[*]}] -datapath_only 2
+--------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     
+set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_stat_k/bus_data_r_bclk[*]}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_stat_k/bus_data_r_aclk[*]}] -datapath_only 2
+
+Type           :     SMD
+
+Statistics:
+Max            : SWNS      0.685ns, STNS      0.000ns,         0 Viol Endpoints,        24 Total Endpoints
+Min            : HWNS      0.000ns, HTNS      0.000ns,         0 Viol Endpoints,         0 Total Endpoints
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 0.685ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[1]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[2]_syn_3.mi[0] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 1.199ns (cell 0.289ns (24%), net 0.910ns (76%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[1]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y053z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[1]_syn_3.q[0]
+net (fo=1)                              0.910          1.056          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[4],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[2]_syn_3.mi[0]
+reg                 x028y054z2          0.143    r     1.199          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[4],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.199               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[2]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.685               
+
+Slack               : 0.685ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[19]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[19]_syn_3.mi[0] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 1.199ns (cell 0.289ns (24%), net 0.910ns (76%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[19]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x031y056z2          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[19]_syn_3.q[0]
+net (fo=1)                              0.910          1.056          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[20],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[19]_syn_3.mi[0]
+reg                 x031y056z0          0.143    r     1.199          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[20],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.199               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[19]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.685               
+
+Slack               : 0.838ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[3]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[3]_syn_3.mi[0] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 1.046ns (cell 0.289ns (27%), net 0.757ns (73%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[3]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y052z3          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[3]_syn_3.q[0]
+net (fo=1)                              0.757          0.903          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[6],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[3]_syn_3.mi[0]
+reg                 x030y052z0          0.143    r     1.046          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[6],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.046               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[3]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.838               
+
+Slack               : 0.838ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[5]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[5]_syn_3.mi[0] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 1.046ns (cell 0.289ns (27%), net 0.757ns (73%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[5]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x028y052z3          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[5]_syn_3.q[0]
+net (fo=1)                              0.757          0.903          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[7],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[5]_syn_3.mi[0]
+reg                 x027y052z0          0.143    r     1.046          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[7],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.046               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[5]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.838               
+
+Slack               : 0.838ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[11]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[11]_syn_3.mi[1] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 1.046ns (cell 0.289ns (27%), net 0.757ns (73%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[11]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y056z0          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[11]_syn_3.q[1]
+net (fo=1)                              0.757          0.903          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[11],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[11]_syn_3.mi[1]
+reg                 x028y056z2          0.143    r     1.046          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[11],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.046               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[11]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.838               
+
+Slack               : 0.956ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[14]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[16]_syn_3.mi[1] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 0.928ns (cell 0.289ns (31%), net 0.639ns (69%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[14]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y054z0          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[14]_syn_3.q[0]
+net (fo=1)                              0.639          0.785          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[16],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[16]_syn_3.mi[1]
+reg                 x029y054z2          0.143    r     0.928          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[16],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.928               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[16]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.956               
+
+Slack               : 1.109ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[2]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[22]_syn_3.mi[1] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 0.775ns (cell 0.289ns (37%), net 0.486ns (63%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[2]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x028y052z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[2]_syn_3.q[0]
+net (fo=1)                              0.486          0.632          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[22],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[22]_syn_3.mi[1]
+reg                 x028y051z3          0.143    r     0.775          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[22],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.775               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[22]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  1.109               
+
+Slack               : 1.119ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[18]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[10]_syn_3.mi[1] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 0.765ns (cell 0.289ns (37%), net 0.476ns (63%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[18]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y056z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[18]_syn_3.q[0]
+net (fo=1)                              0.476          0.622          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[10],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[10]_syn_3.mi[1]
+reg                 x029y055z1          0.143    r     0.765          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[10],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.765               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[10]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  1.119               
+
+Slack               : 1.122ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[1]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[15]_syn_3.mi[0] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 0.762ns (cell 0.289ns (37%), net 0.473ns (63%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[1]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y053z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[1]_syn_3.q[1]
+net (fo=1)                              0.473          0.619          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[1],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[15]_syn_3.mi[0]
+reg                 x029y053z3          0.143    r     0.762          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[1],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.762               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[15]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  1.122               
+
+Slack               : 1.122ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[17]_syn_3.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[16]_syn_3.mi[0] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 0.762ns (cell 0.289ns (37%), net 0.473ns (63%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[17]_syn_3.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y054z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk_reg[17]_syn_3.q[1]
+net (fo=1)                              0.473          0.619          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_bclk[17],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[16]_syn_3.mi[0]
+reg                 x029y054z2          0.143    r     0.762          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk[17],  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.762               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/bus_data_r_aclk_reg[16]_syn_3.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  1.122               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+
+
+Timing details for constraint:
+	set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/req_aclk*}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/req_sync1_bclk*}] -datapath_only 2
+--------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     
+set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/req_aclk*}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/req_sync1_bclk*}] -datapath_only 2
+
+Type           :     SMD
+
+Statistics:
+Max            : SWNS      1.122ns, STNS      0.000ns,         0 Viol Endpoints,         2 Total Endpoints
+Min            : HWNS      0.000ns, HTNS      0.000ns,         0 Viol Endpoints,         0 Total Endpoints
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 1.122ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/req_aclk_reg_syn_10.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/req_sync1_bclk_reg_syn_4.mi[0] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 0.762ns (cell 0.289ns (37%), net 0.473ns (63%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 3
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/req_aclk_reg_syn_10.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x022y054z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/req_aclk_reg_syn_10.q[0]
+net (fo=3)                              0.473          0.619          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/req_aclk,  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/req_sync1_bclk_reg_syn_4.mi[0]
+reg                 x022y054z3          0.143    r     0.762          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/req_sync1_bclk,  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.762               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/req_sync1_bclk_reg_syn_4.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  1.122               
+
+Slack               : 1.253ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/req_aclk_reg_syn_13.clk (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/req_sync2_bclk_reg_syn_4.mi[0] (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { u_pll/pll_inst.clkc[0] rising@0.000ns - config_inst.jtck rising@0.000ns }
+Data Path Delay     : 0.631ns (cell 0.289ns (45%), net 0.342ns (55%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 3
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/req_aclk_reg_syn_13.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x026y056z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/req_aclk_reg_syn_13.q[0]
+net (fo=3)                              0.342          0.488          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/req_aclk,  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/req_sync2_bclk_reg_syn_4.mi[0]
+reg                 x027y056z1          0.143    r     0.631          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/req_sync1_bclk,  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.631               
+
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/req_sync2_bclk_reg_syn_4.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  1.253               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+
+
+Timing details for constraint:
+	set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/ack_bclk*}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/ack_sync1_aclk*}] -datapath_only 2
+--------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     
+set_max_delay -nowarn -from [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/ack_bclk*}] -to [get_regs {debug_hub_top/u_debughub/slave_gen[*]$U_handshake_sync_*/U_handshake_sync/ack_sync1_aclk*}] -datapath_only 2
+
+Type           :     SMD
+
+Statistics:
+Max            : SWNS      1.122ns, STNS      0.000ns,         0 Viol Endpoints,         2 Total Endpoints
+Min            : HWNS      0.000ns, HTNS      0.000ns,         0 Viol Endpoints,         0 Total Endpoints
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 1.122ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/ack_bclk_reg_syn_8.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/ack_sync2_aclk_reg_syn_4.mi[0] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 0.762ns (cell 0.289ns (37%), net 0.473ns (63%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/ack_bclk_reg_syn_8.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x026y052z1          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/ack_bclk_reg_syn_8.q[0]
+net (fo=2)                              0.473          0.619          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/ack_bclk,  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/ack_sync2_aclk_reg_syn_4.mi[0]
+reg                 x026y052z3          0.143    r     0.762          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/ack_sync1_aclk,  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.762               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_ctrl_k/U_handshake_sync/ack_sync2_aclk_reg_syn_4.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  1.122               
+
+Slack               : 1.269ns
+Begin Point         : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/ack_bclk_reg_syn_8.clk (rising edge triggered by clock u_pll/pll_inst.clkc[0]  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/ack_sync1_aclk_reg_syn_4.mi[1] (rising edge triggered by clock config_inst.jtck  { rise@0.000000ns  fall@50.000000ns  period=100.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 2.000ns { config_inst.jtck rising@0.000ns - u_pll/pll_inst.clkc[0] rising@0.000ns }
+Data Path Delay     : 0.615ns (cell 0.289ns (46%), net 0.326ns (54%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 2
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                H3                  0.000          0.000          pin: sys_clk
+hierarchy                               0.000          0.000          pin: sys_clk_syn_2.ipad
+PAD                 x040y035            0.000          0.000          pin: sys_clk_syn_2.di
+net (fo=1)          x040y000            0.000          0.000          net: sys_clk_dup_1,  ../../rtl/top.v(5)
+                                                                      pin: u_pll/pll_inst.refclk
+PLL                 x040y000            0.000          0.000          pin: u_pll/pll_inst.clkc[0]
+net (fo=1)                              0.000          0.000          net: u_pll/clk0_buf,  ../../al_ip/PLL_0/PLL_0.v(37)
+                                                                      pin: u_pll/bufg_feedback.clki
+GCLK                x039y001z2          0.000          0.000          pin: u_pll/bufg_feedback.clko
+net (fo=2275)                           0.000          0.000          net: u_briey/axi_core_cpu/io_axiClk,  ../../rtl/Briey.v(3413)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/ack_bclk_reg_syn_8.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x029y056z3          0.146    r     0.146          pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/ack_bclk_reg_syn_8.q[0]
+net (fo=2)                              0.326          0.472          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/ack_bclk,  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/ack_sync1_aclk_reg_syn_4.mi[1]
+reg                 x029y057z3          0.143    r     0.615          net: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/ack_sync1_aclk,  C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0)
+--------------------------------------------------------------------  ---------------
+Arrival                                                0.615               
+
+source latency                          0.000          0.000               
+CONFIG              x000y068            0.000          0.000          pin: config_inst.jtck
+net (fo=1)                              0.000          0.000          net: cwc_jtck,  NOFILE(0)
+                                                                      pin: cwc_jtck_syn_1.clki
+GCLK                x001y068z0          0.000          0.000          pin: cwc_jtck_syn_1.clko
+net (fo=159)                            0.000          0.000          net: cwc_jtck_syn_2,  NOFILE(0)
+                                                                      pin: debug_hub_top/u_debughub/slave_gen[0]$U_handshake_sync_stat_k/U_handshake_sync/ack_sync1_aclk_reg_syn_4.clk
+constraint delay                        2.000          2.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116          1.884               
+clock uncertainty                       0.000          1.884               
+clock pessimism                         0.000          1.884               
+--------------------------------------------------------------------  ---------------
+Required                                               1.884               
+--------------------------------------------------------------------  ---------------
+Slack                                                  1.269               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+
+
+
+

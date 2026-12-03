@@ -1,0 +1,514 @@
+============================================================
+   TD Release_2026.2
+   Copyright (c) 2012-2026 Anlogic Inc.
+   Executable = C:/Anlogic/TD_Release_2026.2.210.850/bin/run.exe
+   Build number = 6.2.3.210850
+   Built at =   11:35:58 Aug 19 2026
+   Run by =     qinyu
+   Run Date =   Wed Dec  2 23:06:14 2026
+
+   Run on =     LHJ
+============================================================
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in ../../rtl/Briey.v(8979)
+HDL-5343 WARNING: system task 'display' is ignored for synthesis in ../../rtl/Briey.v(15269)
+HDL-5314 WARNING: net 'IBusCachedPlugin_mmuBus_rsp_bypassTranslation' does not have a driver in ../../rtl/Briey.v(4026)
+HDL-5314 WARNING: net 'DBusCachedPlugin_mmuBus_rsp_bypassTranslation' does not have a driver in ../../rtl/Briey.v(4041)
+HDL-5317 WARNING: input port 'io_cpu_fetch_isRemoved' is not connected on this instance in ../../rtl/Briey.v(5173)
+HDL-5317 WARNING: input port 'io_cpu_writeBack_fence_SW' is not connected on this instance in ../../rtl/Briey.v(5217)
+HDL-5323 WARNING: input port 'dBus_rsp_payload_last' remains unconnected for this instance in ../../rtl/Briey.v(774)
+HDL-5323 WARNING: input port 'debugAsyncReset' remains unconnected for this instance in ../../rtl/top.v(110)
+SYN-5014 WARNING: Port "core_interrupt" in model top is either unconnected or has no load.
+SYN-5014 WARNING: Port "resetCtrl_axiReset" in model Apb3Router is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[31]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[30]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[29]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[28]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[27]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[26]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[25]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[24]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[23]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[22]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[21]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[20]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[19]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[18]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[17]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[16]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[15]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[14]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[13]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[12]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[11]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[10]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[9]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[8]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[7]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[6]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[5]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[4]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[3]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[2]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[1]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[0]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_burst[1]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_burst[0]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_cache[3]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_cache[2]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_cache[1]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_cache[0]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_prot[2]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_prot[1]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_prot[0]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[31]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[30]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[29]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[28]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[27]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[26]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[25]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[24]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[23]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[22]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[21]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[20]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[19]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[18]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[17]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[16]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[15]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[14]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[13]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[12]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[11]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[10]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[9]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[8]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[7]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[6]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[5]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[4]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[3]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[2]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[1]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[0]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_burst[1]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_burst[0]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_len[7]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_len[6]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_len[5]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_len[4]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_len[3]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_len[2]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_len[1]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_len[0]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_size[2]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_size[1]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_size[0]" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_last" in model Axi4SharedToApb3Bridge is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_isUser" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_isValid" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[31]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[30]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[29]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[28]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[27]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[26]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[25]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[24]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[23]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[22]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[21]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[20]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[19]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[18]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[17]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[16]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[15]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[14]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[13]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[12]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[11]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[10]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[9]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[8]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[7]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[6]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[5]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[4]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[3]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[2]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[1]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_decode_pc[0]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_isRemoved" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[31]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[30]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[29]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[28]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[27]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[26]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[25]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[24]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[23]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[22]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[21]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[20]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[19]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[18]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[17]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[16]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[15]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[14]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[13]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[12]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[11]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[10]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[9]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[8]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[7]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[6]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[5]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[4]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[3]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[2]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[1]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_fetch_pc[0]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_isValid" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[31]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[30]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[29]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[28]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[27]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[26]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[25]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[24]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[23]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[22]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[21]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[20]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[19]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[18]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[17]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[16]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[15]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[14]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[13]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[12]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[1]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_prefetch_pc[0]" in model InstructionCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[31]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[30]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[29]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[28]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[27]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[26]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[25]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[24]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[23]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[22]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[21]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[20]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[19]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[18]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[17]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[16]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[15]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[14]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[13]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_execute_address[12]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[31]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[30]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[29]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[28]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[27]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[26]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[25]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[24]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[23]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[22]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[21]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[20]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[19]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[18]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[17]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[16]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[15]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[14]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[13]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_memory_address[12]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[31]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[30]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[29]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[28]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[27]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[26]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[25]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[24]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[23]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[22]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[21]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[20]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[19]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[18]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[17]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[16]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[15]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[14]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[13]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[12]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[11]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[10]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[9]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[8]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[7]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[6]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[5]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[4]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[3]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[2]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[1]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_address[0]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_exclusiveOk" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_FM[3]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_FM[2]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_FM[1]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_FM[0]" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_PI" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_PO" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_PR" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_PW" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_SI" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_SO" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_SR" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_fence_SW" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_isFiring" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writeBack_isUser" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_cpu_writesPending" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_mem_rsp_payload_last" in model DataCache is either unconnected or has no load.
+SYN-5014 WARNING: Port "_zz_1" in model BufferCC_3 is either unconnected or has no load.
+SYN-5014 WARNING: Port "resetCtrl_axiReset" in model BufferCC_6 is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[31]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[30]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[29]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[28]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[27]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[26]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[25]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[24]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[23]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[22]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[21]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[20]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[19]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[18]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[17]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[16]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[15]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[14]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[13]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[12]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[11]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[10]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[9]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[8]" in model Apb3Gpio is either unconnected or has no load.
+SYN-5014 WARNING: Port "resetCtrl_axiReset" in model BufferCC is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_last" in model Axi4SharedOnChipRam is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_output_b_payload_id[3]" in model Axi4SharedArbiter is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_last" in model Axi4SharedSdramCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_output_b_payload_id[3]" in model Axi4SharedArbiter_1 is either unconnected or has no load.
+SYN-5014 WARNING: Port "resetCtrl_axiReset" in model BufferCC_1 is either unconnected or has no load.
+SYN-5014 WARNING: Port "resetCtrl_axiReset" in model Prescaler is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[31]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[30]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[29]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[28]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[27]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[26]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[25]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[24]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[23]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[22]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[21]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_apb_PWDATA[20]" in model Apb3UartCtrl is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[31]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[30]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[29]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[28]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[27]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[26]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[25]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[24]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[23]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[22]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[21]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[20]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[19]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[18]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[17]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[16]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[15]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[14]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[13]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[12]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[11]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[10]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[9]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[8]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[7]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[6]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[5]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[4]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[3]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[2]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[1]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_addr[0]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_cache[3]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_cache[2]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_cache[1]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_cache[0]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_prot[2]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_prot[1]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_prot[0]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_size[2]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_size[1]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_arw_payload_size[0]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[31]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[30]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[29]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[28]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[27]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[26]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[25]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[24]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[23]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[22]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[21]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[20]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[19]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[18]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[17]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[16]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[15]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[14]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[13]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[12]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[11]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[10]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[9]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[8]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[7]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[6]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[5]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[4]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[3]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[2]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[1]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_r_payload_data[0]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[31]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[30]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[29]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[28]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[27]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[26]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[25]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[24]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[23]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[22]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[21]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[20]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[19]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[18]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[17]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[16]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[15]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[14]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[13]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[12]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[11]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[10]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[9]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[8]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[7]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[6]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[5]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[4]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[3]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[2]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[1]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_data[0]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_strb[3]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_strb[2]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_strb[1]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_w_payload_strb[0]" in model Axi4SharedErrorSlave is either unconnected or has no load.
+SYN-5013 WARNING: Undriven net: model "top" / net "u_briey/debugAsyncReset" in ../../rtl/Briey.v(10)
+		the net's pin: pin "i" in ../../rtl/Briey.v(623)
+SYN-5013 WARNING: Undriven net: model "top" / net "u_briey/io_coreInterrupt" in ../../rtl/Briey.v(33)
+		the net's pin: pin "i" in ../../rtl/Briey.v(808)
+SYN-5025 WARNING: Using 0 for all undriven pins and nets
+SYN-5123 WARNING: Register "u_briey/axi_sdramCtrl/ctrl/chip_sdram_CASn_reg" in ../../rtl/Briey.v(17155) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_sdramCtrl/ctrl/chip_sdram_WEn_reg" in ../../rtl/Briey.v(17155) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/dBus_cmd_rData_size_reg[0]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/dBus_cmd_rData_size_reg[2]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_arw_rData_len_1_reg[0]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_arw_rData_len_reg[0]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_arw_rData_size_1_reg[1]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_arw_rData_size_reg[1]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi4ReadOnlyDecoder_1/errorSlave/remaining_reg[0]" in ../../rtl/Briey.v(12409) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi4ReadOnlyDecoder_1/errorSlave/remaining_reg[1]" in ../../rtl/Briey.v(12409) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi4ReadOnlyDecoder_1/errorSlave/remaining_reg[2]" in ../../rtl/Briey.v(12409) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/dBusToAxi4Shared_cmdPreFork_haltWhen_fork2_logic_linkEnable_0_reg" in ../../rtl/Briey.v(1544) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/dBusToAxi4Shared_cmdPreFork_haltWhen_fork2_logic_linkEnable_1_reg" in ../../rtl/Briey.v(1544) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/dBus_cmd_stage_stage_rValidN_reg" in ../../rtl/Briey.v(1544) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_w_rValidN_1_reg" in ../../rtl/Briey.v(1544) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_w_rValidN_reg" in ../../rtl/Briey.v(1544) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_apbBridge_io_axi_arbiter/cmdArbiter_io_output_fork2_logic_linkEnable_0_reg" in ../../rtl/Briey.v(2141) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_apbBridge_io_axi_arbiter/cmdArbiter_io_output_fork2_logic_linkEnable_1_reg" in ../../rtl/Briey.v(2141) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/CsrPlugin_running_reg" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/IBusCachedPlugin_cache/lineLoader_flushPending_reg" in ../../rtl/Briey.v(15521) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/dataCache_1/stageB_flusher_start_reg" in ../../rtl/Briey.v(15228) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_ram_io_axi_arbiter/cmdArbiter_io_output_fork2_logic_linkEnable_0_reg" in ../../rtl/Briey.v(2797) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_ram_io_axi_arbiter/cmdArbiter_io_output_fork2_logic_linkEnable_1_reg" in ../../rtl/Briey.v(2797) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_ram_io_axi_arbiter/cmdArbiter/maskLocked_1_reg" in ../../rtl/Briey.v(12254) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_sdramCtrl_io_axi_arbiter/cmdArbiter_io_output_fork2_logic_linkEnable_0_reg" in ../../rtl/Briey.v(2469) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_sdramCtrl_io_axi_arbiter/cmdArbiter_io_output_fork2_logic_linkEnable_1_reg" in ../../rtl/Briey.v(2469) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_sdramCtrl_io_axi_arbiter/cmdArbiter/maskLocked_1_reg" in ../../rtl/Briey.v(12125) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_uartCtrl/uartCtrl_1/rx/sampler_samples_1_reg" in ../../rtl/Briey.v(17712) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_uartCtrl/uartCtrl_1/rx/sampler_samples_2_reg" in ../../rtl/Briey.v(17712) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_uartCtrl/uartCtrl_1/rx/sampler_samples_3_reg" in ../../rtl/Briey.v(17712) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_uartCtrl/uartCtrl_1/rx/sampler_samples_4_reg" in ../../rtl/Briey.v(17712) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_uartCtrl/uartCtrl_1/rx/sampler_value_reg" in ../../rtl/Briey.v(17712) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_uartCtrl/uartCtrl_1/tx/_zz_io_txd_reg" in ../../rtl/Briey.v(18000) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/dbus_axi_decoder/_zz_cmdAllowedStart_reg" in ../../rtl/Briey.v(3164) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/CsrPlugin_dcsr_prv_reg[0]" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/CsrPlugin_dcsr_prv_reg[1]" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/CsrPlugin_mstatus_MPP_reg[0]" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/CsrPlugin_mstatus_MPP_reg[1]" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/CsrPlugin_mtvec_base_reg[3]" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/CsrPlugin_mtvec_base_reg[29]" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/IBusCachedPlugin_fetchPc_pcReg_reg[31]" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/_zz_CsrPlugin_privilege_reg[0]" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/_zz_CsrPlugin_privilege_reg[1]" in ../../rtl/Briey.v(8997) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/debugTransportModuleJtagTap_1/logic_systemLogic_bus_rsp_ccToggle/bufferCC_10/buffers_0_reg" in ../../rtl/Briey.v(18170) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/debugTransportModuleJtagTap_1/logic_systemLogic_bus_rsp_ccToggle/bufferCC_10/buffers_1_reg" in ../../rtl/Briey.v(18170) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-6021 CRITICAL-WARNING: Please note that the output port "uart_txd"(location P9) is not able to provide continuous high 'Z' state during the configuration loading process. Top ports in both of below cases have the same issue.
+                           1. The ports are assigned at several specific pin locations mentioned in document TN005.
+                           2. The ports are output or bi-directional.
+                           If you have specific requirements for pin state during configuration, you need to either avoid using the pin locations mentioned above or make sure you have both of below settings for these ports.
+                           1. Set PackReg to "LIMITED" in "Tools -> IO Cosntraint" window or with the set_pin_assignment constraint in ADC file.
+                           2. Set auto_clear_en to 1 in the "Control Options" of "Generate Bitstream".
+                           For more information please refer to document TN005.
+SYN-5041 WARNING: Ram Inst: u_briey/axi_core_cpu/debugModule_1/logic_progbufX_mem_syn_11 has wrong RAM_STYLE/ROM_STYLE setting, AUTO is really used in ram inference
+SYN-5041 WARNING: Ram Inst: u_briey/axi_sdramCtrl/ctrl/chip_backupIn_fifo/fifo/logic_ram_syn_12 has wrong RAM_STYLE/ROM_STYLE setting, AUTO is really used in ram inference
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/RegFilePlugin_regFile_syn_12(../../rtl/Briey.v(4906))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/RegFilePlugin_regFile_syn_13(../../rtl/Briey.v(4906))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/IBusCachedPlugin_cache/banks_0_syn_12(../../rtl/Briey.v(15404))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/IBusCachedPlugin_cache/ways_0_tags_syn_12(../../rtl/Briey.v(15405))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_data_symbol0_syn_12(../../rtl/Briey.v(14658))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_data_symbol1_syn_12(../../rtl/Briey.v(14659))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_data_symbol2_syn_12(../../rtl/Briey.v(14660))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_data_symbol3_syn_12(../../rtl/Briey.v(14661))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_tags_syn_12(../../rtl/Briey.v(14657))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_ram/ram_symbol0_syn_12(../../rtl/Briey.v(11672))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_ram/ram_symbol1_syn_12(../../rtl/Briey.v(11673))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_ram/ram_symbol2_syn_12(../../rtl/Briey.v(11674))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_ram/ram_symbol3_syn_12(../../rtl/Briey.v(11675))" will be ignored since gate eram_init is set to off

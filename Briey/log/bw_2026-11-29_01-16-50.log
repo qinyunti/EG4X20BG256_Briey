@@ -1,0 +1,79 @@
+============================================================
+   BW Release_2026.2
+   Copyright (c) 2012-2026 Anlogic Inc.
+   Executable = C:/Anlogic/TD_Release_2026.2.210.850/bin/bw.exe
+   Build number = 6.2.3.210850
+   Built at =   11:48:51 Aug 19 2026
+   Run by =     qinyu
+   Run Date =   Sun Nov 29 01:16:50 2026
+
+   Run on =     LHJ
+============================================================
+RUN-1002 : start command "connect_cable -allink"
+RUN-1003 : finish command "connect_cable -allink" in  0.000013s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 61 MB, reserved memory is 37 MB, peak memory is 61 MB
+RUN-1002 : start command "download -bit Briey_Runs\best_result\Briey.bit -mode jtag -spd 7 -cable 0"
+PRG-2014 : Chip validation success: EG4X20
+RUN-1002 : start command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 5.000000 -bit Briey_Runs/best_result/Briey.bit"
+RUN-1003 : finish command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 5.000000 -bit Briey_Runs/best_result/Briey.bit" in  0.260284s wall, 0.281250s user + 0.062500s system = 0.343750s CPU (132.1%)
+
+RUN-1004 : used memory is 112 MB, reserved memory is 77 MB, peak memory is 127 MB
+RUN-1002 : start command "program -cable 0 -mode svf -spd 7 -p"
+RUN-1003 : finish command "program -cable 0 -mode svf -spd 7 -p" in  3.335630s wall, 0.171875s user + 0.328125s system = 0.500000s CPU (15.0%)
+
+RUN-1004 : used memory is 98 MB, reserved memory is 63 MB, peak memory is 127 MB
+RUN-1003 : finish command "download -bit Briey_Runs\best_result\Briey.bit -mode jtag -spd 7 -cable 0" in  3.794182s wall, 0.468750s user + 0.406250s system = 0.875000s CPU (23.1%)
+
+RUN-1004 : used memory is 98 MB, reserved memory is 63 MB, peak memory is 127 MB
+GUI-1001 : Downloading succeeded!
+RUN-1002 : start command "download -bit Briey_Runs\best_result\Briey.bit -mode jtag -spd 7 -cable 0"
+PRG-2014 : Chip validation success: EG4X20
+RUN-1002 : start command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 5.000000 -bit Briey_Runs/best_result/Briey.bit"
+RUN-1003 : finish command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 5.000000 -bit Briey_Runs/best_result/Briey.bit" in  0.267073s wall, 0.265625s user + 0.015625s system = 0.281250s CPU (105.3%)
+
+RUN-1004 : used memory is 113 MB, reserved memory is 78 MB, peak memory is 128 MB
+RUN-1002 : start command "program -cable 0 -mode svf -spd 7 -p"
+RUN-1003 : finish command "program -cable 0 -mode svf -spd 7 -p" in  3.339134s wall, 0.296875s user + 0.312500s system = 0.609375s CPU (18.2%)
+
+RUN-1004 : used memory is 99 MB, reserved memory is 65 MB, peak memory is 128 MB
+RUN-1003 : finish command "download -bit Briey_Runs\best_result\Briey.bit -mode jtag -spd 7 -cable 0" in  3.803238s wall, 0.578125s user + 0.343750s system = 0.921875s CPU (24.2%)
+
+RUN-1004 : used memory is 99 MB, reserved memory is 65 MB, peak memory is 128 MB
+GUI-1001 : Downloading succeeded!
+RUN-1002 : start command "download -bit Briey_Runs\best_result\Briey.bit -mode jtag -spd 7 -cable 0"
+PRG-2014 : Chip validation success: EG4X20
+RUN-1002 : start command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 5.000000 -bit Briey_Runs/best_result/Briey.bit"
+RUN-1003 : finish command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 5.000000 -bit Briey_Runs/best_result/Briey.bit" in  0.266027s wall, 0.250000s user + 0.046875s system = 0.296875s CPU (111.6%)
+
+RUN-1004 : used memory is 113 MB, reserved memory is 79 MB, peak memory is 128 MB
+RUN-1002 : start command "program -cable 0 -mode svf -spd 7 -p"
+RUN-1003 : finish command "program -cable 0 -mode svf -spd 7 -p" in  3.338687s wall, 0.140625s user + 0.265625s system = 0.406250s CPU (12.2%)
+
+RUN-1004 : used memory is 99 MB, reserved memory is 65 MB, peak memory is 128 MB
+RUN-1003 : finish command "download -bit Briey_Runs\best_result\Briey.bit -mode jtag -spd 7 -cable 0" in  3.801842s wall, 0.421875s user + 0.359375s system = 0.781250s CPU (20.5%)
+
+RUN-1004 : used memory is 99 MB, reserved memory is 65 MB, peak memory is 128 MB
+GUI-1001 : Downloading succeeded!
+RUN-1002 : start command "download -bit Briey_Runs\best_result\Briey.bit -mode jtag -spd 7 -cable 0"
+PRG-2014 : Chip validation success: EG4X20
+RUN-1002 : start command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 5.000000 -bit Briey_Runs/best_result/Briey.bit"
+RUN-1003 : finish command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 5.000000 -bit Briey_Runs/best_result/Briey.bit" in  0.271797s wall, 0.234375s user + 0.031250s system = 0.265625s CPU (97.7%)
+
+RUN-1004 : used memory is 115 MB, reserved memory is 80 MB, peak memory is 128 MB
+RUN-1002 : start command "program -cable 0 -mode svf -spd 7 -p"
+RUN-1003 : finish command "program -cable 0 -mode svf -spd 7 -p" in  3.324664s wall, 0.171875s user + 0.421875s system = 0.593750s CPU (17.9%)
+
+RUN-1004 : used memory is 100 MB, reserved memory is 64 MB, peak memory is 128 MB
+RUN-1003 : finish command "download -bit Briey_Runs\best_result\Briey.bit -mode jtag -spd 7 -cable 0" in  3.773987s wall, 0.406250s user + 0.453125s system = 0.859375s CPU (22.8%)
+
+RUN-1004 : used memory is 100 MB, reserved memory is 65 MB, peak memory is 128 MB
+GUI-1001 : Downloading succeeded!
+RUN-1002 : start command "connect_cable -allink"
+RUN-1003 : finish command "connect_cable -allink" in  0.000006s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 100 MB, reserved memory is 65 MB, peak memory is 128 MB
+RUN-1002 : start command "connect_cable -allink"
+RUN-1003 : finish command "connect_cable -allink" in  0.000007s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 100 MB, reserved memory is 65 MB, peak memory is 128 MB

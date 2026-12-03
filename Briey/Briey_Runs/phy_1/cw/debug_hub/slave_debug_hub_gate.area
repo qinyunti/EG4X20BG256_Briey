@@ -1,0 +1,43 @@
+standard
+***Report Model: slave_debug_hub Device: EG4X20BG256***
+
+IO Statistics
+#IO                       120   out of    188   63.83%
+  #input                   34
+  #output                  86
+  #inout                    0
+
+LUT Statistics
+#Total_luts               107
+  #lut4                    80
+  #lut5                    27
+  #lut6                     0
+  #lut5_mx41                0
+  #lut4_alu1b               0
+
+Utilization Statistics
+#lut                      107   out of  19600    0.55%
+#reg                      479   out of  19600    2.44%
+#bram                       0   out of     64    0.00%
+  #bram9k                   0
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        0   out of     29    0.00%
+#pad                        0   out of    188    0.00%
+#pll                        0   out of      4    0.00%
+#gclk                       0   out of     16    0.00%
+#csb                        0   out of      2    0.00%
+
+Report Hierarchy Area:
++--------------------------------------------------------------------------------------------------------------------------+
+|Instance                                 |Module                             |lut     |ripple  |seq     |bram    |dsp     |
++--------------------------------------------------------------------------------------------------------------------------+
+|top                                      |slave_debug_hub                    |107     |0       |479     |0       |0       |
+|  u_debughub                             |top_debug_hub                      |104     |0       |479     |0       |0       |
+|    U_tap                                |chip_watcher01_tap                 |9       |0       |4       |0       |0       |
+|    slave_gen[0]$U_handshake_sync_ctrl_k |chip_watcher04_handshake_sync_ctrl |5       |0       |171     |0       |0       |
+|      U_handshake_sync                   |chip_watcher03_handshake_sync      |3       |0       |10      |0       |0       |
+|    slave_gen[0]$U_handshake_sync_stat_k |chip_watcher05_handshake_sync_stat |5       |0       |59      |0       |0       |
+|      U_handshake_sync                   |chip_watcher03_handshake_sync      |5       |0       |10      |0       |0       |
+|    slave_gen[0]$U_register_k            |chip_watcher02_register            |85      |0       |159     |0       |0       |
++--------------------------------------------------------------------------------------------------------------------------+

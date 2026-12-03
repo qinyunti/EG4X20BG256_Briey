@@ -1,0 +1,595 @@
+HDL-5007 WARNING: could not find top-level module/unit; aborting hierarchy tree creation
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+HDL-8007 ERROR: syntax error near 'd' in rtl/Briey.v(12913)
+HDL-5007 WARNING: empty statement in sequential block in rtl/Briey.v(12913)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(12880)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(12952)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(13806)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(14105)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(14158)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(14284)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(14303)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(14793)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(14951)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(15080)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(15107)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(15153)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(15199)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(15222)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(15250)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(15269)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(16500)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/Briey.v(16594)
+PRJ-5303 WARNING: Run syn_1 failed.
+HDL-8007 ERROR: cannot find port 'clk2_out' on this module in rtl/top.v(98)
+HDL-8007 ERROR: cannot find port 'clk3_out' on this module in rtl/top.v(99)
+HDL-8007 ERROR: cannot find port 'clk4_out' on this module in rtl/top.v(100)
+HDL-8007 ERROR: extra comma in port association list is not allowed in rtl/top.v(97)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/top.v(3)
+GUI-5005 WARNING: Unknown file icon ...
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8405 ERROR: sys_clk is not the signal of the project.
+GUI-8405 ERROR: reset_n is not the signal of the project.
+GUI-8405 ERROR: jtag_tms is not the signal of the project.
+GUI-8405 ERROR: jtag_tdi is not the signal of the project.
+GUI-8405 ERROR: jtag_tdo is not the signal of the project.
+GUI-8405 ERROR: jtag_tck is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[2] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[3] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[4] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[5] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[6] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[7] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[8] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[9] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[10] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[11] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[12] is not the signal of the project.
+GUI-8405 ERROR: sdram_ba[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_ba[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[2] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[3] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[4] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[5] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[6] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[7] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[8] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[9] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[10] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[11] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[12] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[13] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[14] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[15] is not the signal of the project.
+GUI-8405 ERROR: sdram_dqm[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_dqm[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_cas_n is not the signal of the project.
+GUI-8405 ERROR: sdram_cke is not the signal of the project.
+GUI-8405 ERROR: sdram_cs_n is not the signal of the project.
+GUI-8405 ERROR: sdram_ras_n is not the signal of the project.
+GUI-8405 ERROR: sdram_we_n is not the signal of the project.
+GUI-8405 ERROR: uart_txd is not the signal of the project.
+GUI-8405 ERROR: uart_rxd is not the signal of the project.
+GUI-8405 ERROR: vga_hsync is not the signal of the project.
+GUI-8405 ERROR: vga_vsync is not the signal of the project.
+GUI-8405 ERROR: vga_color_en is not the signal of the project.
+GUI-8405 ERROR: vga_r[0] is not the signal of the project.
+GUI-8405 ERROR: vga_r[1] is not the signal of the project.
+GUI-8405 ERROR: vga_r[2] is not the signal of the project.
+GUI-8405 ERROR: vga_r[3] is not the signal of the project.
+GUI-8405 ERROR: vga_r[4] is not the signal of the project.
+GUI-8405 ERROR: vga_g[0] is not the signal of the project.
+GUI-8405 ERROR: vga_g[1] is not the signal of the project.
+GUI-8405 ERROR: vga_g[2] is not the signal of the project.
+GUI-8405 ERROR: vga_g[3] is not the signal of the project.
+GUI-8405 ERROR: vga_g[4] is not the signal of the project.
+GUI-8405 ERROR: vga_g[5] is not the signal of the project.
+GUI-8405 ERROR: vga_b[0] is not the signal of the project.
+GUI-8405 ERROR: vga_b[1] is not the signal of the project.
+GUI-8405 ERROR: vga_b[2] is not the signal of the project.
+GUI-8405 ERROR: vga_b[3] is not the signal of the project.
+GUI-8405 ERROR: vga_b[4] is not the signal of the project.
+GUI-8405 ERROR: gpioa_out[0] is not the signal of the project.
+GUI-8405 ERROR: gpiob_in[0] is not the signal of the project.
+GUI-8405 ERROR: timer_ext_clear is not the signal of the project.
+GUI-8405 ERROR: timer_ext_tick is not the signal of the project.
+GUI-8405 ERROR: core_interrupt is not the signal of the project.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8405 ERROR: sys_clk is not the signal of the project.
+GUI-8405 ERROR: reset_n is not the signal of the project.
+GUI-8405 ERROR: jtag_tms is not the signal of the project.
+GUI-8405 ERROR: jtag_tdi is not the signal of the project.
+GUI-8405 ERROR: jtag_tdo is not the signal of the project.
+GUI-8405 ERROR: jtag_tck is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[2] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[3] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[4] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[5] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[6] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[7] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[8] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[9] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[10] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[11] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[12] is not the signal of the project.
+GUI-8405 ERROR: sdram_ba[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_ba[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[2] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[3] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[4] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[5] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[6] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[7] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[8] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[9] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[10] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[11] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[12] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[13] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[14] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[15] is not the signal of the project.
+GUI-8405 ERROR: sdram_dqm[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_dqm[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_cas_n is not the signal of the project.
+GUI-8405 ERROR: sdram_cke is not the signal of the project.
+GUI-8405 ERROR: sdram_cs_n is not the signal of the project.
+GUI-8405 ERROR: sdram_ras_n is not the signal of the project.
+GUI-8405 ERROR: sdram_we_n is not the signal of the project.
+GUI-8405 ERROR: uart_txd is not the signal of the project.
+GUI-8405 ERROR: uart_rxd is not the signal of the project.
+GUI-8405 ERROR: vga_hsync is not the signal of the project.
+GUI-8405 ERROR: vga_vsync is not the signal of the project.
+GUI-8405 ERROR: vga_color_en is not the signal of the project.
+GUI-8405 ERROR: vga_r[0] is not the signal of the project.
+GUI-8405 ERROR: vga_r[1] is not the signal of the project.
+GUI-8405 ERROR: vga_r[2] is not the signal of the project.
+GUI-8405 ERROR: vga_r[3] is not the signal of the project.
+GUI-8405 ERROR: vga_r[4] is not the signal of the project.
+GUI-8405 ERROR: vga_g[0] is not the signal of the project.
+GUI-8405 ERROR: vga_g[1] is not the signal of the project.
+GUI-8405 ERROR: vga_g[2] is not the signal of the project.
+GUI-8405 ERROR: vga_g[3] is not the signal of the project.
+GUI-8405 ERROR: vga_g[4] is not the signal of the project.
+GUI-8405 ERROR: vga_g[5] is not the signal of the project.
+GUI-8405 ERROR: vga_b[0] is not the signal of the project.
+GUI-8405 ERROR: vga_b[1] is not the signal of the project.
+GUI-8405 ERROR: vga_b[2] is not the signal of the project.
+GUI-8405 ERROR: vga_b[3] is not the signal of the project.
+GUI-8405 ERROR: vga_b[4] is not the signal of the project.
+GUI-8405 ERROR: gpioa_out[0] is not the signal of the project.
+GUI-8405 ERROR: gpiob_in[0] is not the signal of the project.
+GUI-8405 ERROR: timer_ext_clear is not the signal of the project.
+GUI-8405 ERROR: timer_ext_tick is not the signal of the project.
+GUI-8405 ERROR: core_interrupt is not the signal of the project.
+GUI-8405 ERROR: sys_clk is not the signal of the project.
+GUI-8405 ERROR: reset_n is not the signal of the project.
+GUI-8405 ERROR: jtag_tms is not the signal of the project.
+GUI-8405 ERROR: jtag_tdi is not the signal of the project.
+GUI-8405 ERROR: jtag_tdo is not the signal of the project.
+GUI-8405 ERROR: jtag_tck is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[2] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[3] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[4] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[5] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[6] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[7] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[8] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[9] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[10] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[11] is not the signal of the project.
+GUI-8405 ERROR: sdram_addr[12] is not the signal of the project.
+GUI-8405 ERROR: sdram_ba[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_ba[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[2] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[3] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[4] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[5] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[6] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[7] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[8] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[9] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[10] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[11] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[12] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[13] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[14] is not the signal of the project.
+GUI-8405 ERROR: sdram_dq[15] is not the signal of the project.
+GUI-8405 ERROR: sdram_dqm[0] is not the signal of the project.
+GUI-8405 ERROR: sdram_dqm[1] is not the signal of the project.
+GUI-8405 ERROR: sdram_cas_n is not the signal of the project.
+GUI-8405 ERROR: sdram_cke is not the signal of the project.
+GUI-8405 ERROR: sdram_cs_n is not the signal of the project.
+GUI-8405 ERROR: sdram_ras_n is not the signal of the project.
+GUI-8405 ERROR: sdram_we_n is not the signal of the project.
+GUI-8405 ERROR: uart_txd is not the signal of the project.
+GUI-8405 ERROR: uart_rxd is not the signal of the project.
+GUI-8405 ERROR: vga_hsync is not the signal of the project.
+GUI-8405 ERROR: vga_vsync is not the signal of the project.
+GUI-8405 ERROR: vga_color_en is not the signal of the project.
+GUI-8405 ERROR: vga_r[0] is not the signal of the project.
+GUI-8405 ERROR: vga_r[1] is not the signal of the project.
+GUI-8405 ERROR: vga_r[2] is not the signal of the project.
+GUI-8405 ERROR: vga_r[3] is not the signal of the project.
+GUI-8405 ERROR: vga_r[4] is not the signal of the project.
+GUI-8405 ERROR: vga_g[0] is not the signal of the project.
+GUI-8405 ERROR: vga_g[1] is not the signal of the project.
+GUI-8405 ERROR: vga_g[2] is not the signal of the project.
+GUI-8405 ERROR: vga_g[3] is not the signal of the project.
+GUI-8405 ERROR: vga_g[4] is not the signal of the project.
+GUI-8405 ERROR: vga_g[5] is not the signal of the project.
+GUI-8405 ERROR: vga_b[0] is not the signal of the project.
+GUI-8405 ERROR: vga_b[1] is not the signal of the project.
+GUI-8405 ERROR: vga_b[2] is not the signal of the project.
+GUI-8405 ERROR: vga_b[3] is not the signal of the project.
+GUI-8405 ERROR: vga_b[4] is not the signal of the project.
+GUI-8405 ERROR: gpioa_out[0] is not the signal of the project.
+GUI-8405 ERROR: gpiob_in[0] is not the signal of the project.
+GUI-8405 ERROR: timer_ext_clear is not the signal of the project.
+GUI-8405 ERROR: timer_ext_tick is not the signal of the project.
+GUI-8405 ERROR: core_interrupt is not the signal of the project.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8816 ERROR: Step opt_gate is already run.
+PRJ-8816 ERROR: Step opt_gate is already run.
+PRJ-5303 WARNING: Run phy_1 failed.
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(86)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(100)
+HDL-8007 ERROR: cannot find port 'clk2_out' on this module in rtl/top.v(63)
+HDL-8007 ERROR: cannot find port 'clk3_out' on this module in rtl/top.v(64)
+HDL-8007 ERROR: cannot find port 'clk4_out' on this module in rtl/top.v(65)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_ready' on this module in rtl/top.v(115)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_valid' on this module in rtl/top.v(116)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_payload_addr' on this module in rtl/top.v(117)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_payload_prot' on this module in rtl/top.v(118)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_ready' on this module in rtl/top.v(119)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_valid' on this module in rtl/top.v(120)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_payload_data' on this module in rtl/top.v(121)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_payload_strb' on this module in rtl/top.v(122)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_payload_last' on this module in rtl/top.v(123)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_b_ready' on this module in rtl/top.v(124)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_b_valid' on this module in rtl/top.v(125)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_b_payload_resp' on this module in rtl/top.v(126)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_ready' on this module in rtl/top.v(127)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_valid' on this module in rtl/top.v(128)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_payload_addr' on this module in rtl/top.v(129)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_payload_prot' on this module in rtl/top.v(130)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(83)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(97)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_ready' on this module in rtl/top.v(112)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_valid' on this module in rtl/top.v(113)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_payload_addr' on this module in rtl/top.v(114)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_payload_prot' on this module in rtl/top.v(115)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_ready' on this module in rtl/top.v(116)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_valid' on this module in rtl/top.v(117)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_payload_data' on this module in rtl/top.v(118)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_payload_strb' on this module in rtl/top.v(119)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_payload_last' on this module in rtl/top.v(120)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_b_ready' on this module in rtl/top.v(121)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_b_valid' on this module in rtl/top.v(122)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_b_payload_resp' on this module in rtl/top.v(123)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_ready' on this module in rtl/top.v(124)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_valid' on this module in rtl/top.v(125)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_payload_addr' on this module in rtl/top.v(126)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_payload_prot' on this module in rtl/top.v(127)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_r_ready' on this module in rtl/top.v(128)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_r_valid' on this module in rtl/top.v(129)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_r_payload_data' on this module in rtl/top.v(130)
+HDL-5007 WARNING: block identifier is required on this block in rtl/Briey.v(85)
+HDL-5007 WARNING: block identifier is required on this block in rtl/Briey.v(99)
+HDL-8007 ERROR: '.name implicit port connection' is not allowed in this dialect; use SystemVerilog mode instead in rtl/Briey.v(122)
+HDL-8007 ERROR: unexpected EOF in rtl/Briey.v(122)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(83)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(97)
+HDL-5007 WARNING: block identifier is required on this block in rtl/Briey.v(85)
+HDL-5007 WARNING: block identifier is required on this block in rtl/Briey.v(99)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(83)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(97)
+HDL-7201 CRITICAL-WARNING: overwrite current module 'top' in rtl/top.v(3)
+HDL-7307 CRITICAL-WARNING: previous definition of design element module 'top' is here. This is because multiple modules(values) with the same name are defined. Please consider rewriting code in rtl/Briey.v(3)
+HDL-5007 WARNING: block identifier is required on this block in rtl/Briey.v(85)
+HDL-5007 WARNING: block identifier is required on this block in rtl/Briey.v(99)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(83)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(97)
+HDL-7201 CRITICAL-WARNING: overwrite current module 'top' in rtl/top.v(3)
+HDL-7307 CRITICAL-WARNING: previous definition of design element module 'top' is here. This is because multiple modules(values) with the same name are defined. Please consider rewriting code in rtl/Briey.v(3)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(83)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(97)
+HDL-7201 CRITICAL-WARNING: overwrite current module 'top' in rtl/top.v(3)
+HDL-7307 CRITICAL-WARNING: previous definition of design element module 'top' is here. This is because multiple modules(values) with the same name are defined. Please consider rewriting code in rtl/Briey.v(3)
+HDL-8007 ERROR: syntax error near 'assign' in rtl/top.v(84)
+HDL-8007 ERROR: Verilog 2000 keyword 'assign' used in incorrect context in rtl/top.v(84)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(83)
+HDL-8007 ERROR: syntax error near 'end' in rtl/top.v(86)
+HDL-8007 ERROR: Verilog 2000 keyword 'end' used in incorrect context in rtl/top.v(86)
+HDL-8007 ERROR: syntax error near 'assign' in rtl/top.v(98)
+HDL-8007 ERROR: Verilog 2000 keyword 'assign' used in incorrect context in rtl/top.v(98)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(97)
+HDL-8007 ERROR: syntax error near 'end' in rtl/top.v(100)
+HDL-8007 ERROR: Verilog 2000 keyword 'end' used in incorrect context in rtl/top.v(100)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/top.v(3)
+HDL-8007 ERROR: cannot find port 'clk2_out' on this module in rtl/Briey.v(63)
+HDL-8007 ERROR: cannot find port 'clk3_out' on this module in rtl/Briey.v(64)
+HDL-8007 ERROR: cannot find port 'clk4_out' on this module in rtl/Briey.v(65)
+HDL-8007 ERROR: syntax error near 'assign' in rtl/top.v(99)
+HDL-8007 ERROR: Verilog 2000 keyword 'assign' used in incorrect context in rtl/top.v(99)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(98)
+HDL-8007 ERROR: syntax error near 'end' in rtl/top.v(101)
+HDL-8007 ERROR: Verilog 2000 keyword 'end' used in incorrect context in rtl/top.v(101)
+HDL-8007 ERROR: ignore module module due to previous errors in rtl/top.v(3)
+HDL-8007 ERROR: cannot find port 'clk2_out' on this module in rtl/Briey.v(63)
+HDL-8007 ERROR: cannot find port 'clk3_out' on this module in rtl/Briey.v(64)
+HDL-8007 ERROR: cannot find port 'clk4_out' on this module in rtl/Briey.v(65)
+HDL-7201 CRITICAL-WARNING: overwrite current module 'top' in rtl/top.v(3)
+HDL-7307 CRITICAL-WARNING: previous definition of design element module 'top' is here. This is because multiple modules(values) with the same name are defined. Please consider rewriting code in rtl/Briey.v(3)
+GUI-5005 WARNING: Unknown file icon ...
+GUI-5005 WARNING: Unknown file icon ...
+GUI-5005 WARNING: Unknown file icon ...
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_ready' on this module in rtl/top.v(114)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_valid' on this module in rtl/top.v(115)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_payload_addr' on this module in rtl/top.v(116)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_aw_payload_prot' on this module in rtl/top.v(117)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_ready' on this module in rtl/top.v(118)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_valid' on this module in rtl/top.v(119)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_payload_data' on this module in rtl/top.v(120)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_payload_strb' on this module in rtl/top.v(121)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_w_payload_last' on this module in rtl/top.v(122)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_b_ready' on this module in rtl/top.v(123)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_b_valid' on this module in rtl/top.v(124)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_b_payload_resp' on this module in rtl/top.v(125)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_ready' on this module in rtl/top.v(126)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_valid' on this module in rtl/top.v(127)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_payload_addr' on this module in rtl/top.v(128)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_ar_payload_prot' on this module in rtl/top.v(129)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_r_ready' on this module in rtl/top.v(130)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_r_valid' on this module in rtl/top.v(131)
+HDL-8007 ERROR: cannot find port 'io_sdramCtrl_axi_r_payload_data' on this module in rtl/top.v(132)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(85)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(99)
+HDL-8007 ERROR: cannot find port 'clk2_out' on this module in rtl/top.v(63)
+HDL-8007 ERROR: cannot find port 'clk3_out' on this module in rtl/top.v(64)
+HDL-8007 ERROR: cannot find port 'clk4_out' on this module in rtl/top.v(65)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(82)
+HDL-5007 WARNING: block identifier is required on this block in rtl/top.v(96)
+PRJ-5303 WARNING: Run phy_1 failed.
+PRJ-5303 WARNING: Run phy_1 failed.
+PRJ-8816 ERROR: Step opt_gate is already run.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+HDL-8007 ERROR: cannot find port 'io_vgaClk' on this module in rtl/top.v(109)
+HDL-8007 ERROR: cannot find port 'io_gpioB_read' on this module in rtl/top.v(136)
+HDL-8007 ERROR: cannot find port 'io_gpioB_write' on this module in rtl/top.v(137)
+HDL-8007 ERROR: cannot find port 'io_gpioB_writeEnable' on this module in rtl/top.v(138)
+HDL-8007 ERROR: cannot find port 'io_vga_vSync' on this module in rtl/top.v(145)
+HDL-8007 ERROR: cannot find port 'io_vga_hSync' on this module in rtl/top.v(146)
+HDL-8007 ERROR: cannot find port 'io_vga_colorEn' on this module in rtl/top.v(147)
+HDL-8007 ERROR: cannot find port 'io_vga_color_r' on this module in rtl/top.v(148)
+HDL-8007 ERROR: cannot find port 'io_vga_color_g' on this module in rtl/top.v(149)
+HDL-8007 ERROR: cannot find port 'io_vga_color_b' on this module in rtl/top.v(150)
+HDL-8007 ERROR: cannot find port 'io_vgaClk' on this module in rtl/top.v(100)
+HDL-8007 ERROR: cannot find port 'io_gpioB_read' on this module in rtl/top.v(127)
+HDL-8007 ERROR: cannot find port 'io_gpioB_write' on this module in rtl/top.v(128)
+HDL-8007 ERROR: cannot find port 'io_gpioB_writeEnable' on this module in rtl/top.v(129)
+HDL-8007 ERROR: cannot find port 'io_vga_vSync' on this module in rtl/top.v(136)
+HDL-8007 ERROR: cannot find port 'io_vga_hSync' on this module in rtl/top.v(137)
+HDL-8007 ERROR: cannot find port 'io_vga_colorEn' on this module in rtl/top.v(138)
+HDL-8007 ERROR: cannot find port 'io_vga_color_r' on this module in rtl/top.v(139)
+HDL-8007 ERROR: cannot find port 'io_vga_color_g' on this module in rtl/top.v(140)
+HDL-8007 ERROR: cannot find port 'io_vga_color_b' on this module in rtl/top.v(141)
+HDL-8007 ERROR: cannot find port 'io_gpioB_read' on this module in rtl/top.v(126)
+HDL-8007 ERROR: cannot find port 'io_gpioB_write' on this module in rtl/top.v(127)
+HDL-8007 ERROR: cannot find port 'io_gpioB_writeEnable' on this module in rtl/top.v(128)
+HDL-8007 ERROR: cannot find port 'io_vga_vSync' on this module in rtl/top.v(135)
+HDL-8007 ERROR: cannot find port 'io_vga_hSync' on this module in rtl/top.v(136)
+HDL-8007 ERROR: cannot find port 'io_vga_colorEn' on this module in rtl/top.v(137)
+HDL-8007 ERROR: cannot find port 'io_vga_color_r' on this module in rtl/top.v(138)
+HDL-8007 ERROR: cannot find port 'io_vga_color_g' on this module in rtl/top.v(139)
+HDL-8007 ERROR: cannot find port 'io_vga_color_b' on this module in rtl/top.v(140)
+PRJ-5303 WARNING: Run phy_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+USR-8001 ERROR: Design contains multiple IOSTANDARD setups on bank 1.
+PRJ-5306 WARNING: Failed to reset syn_1: some files cannot be removed in E:/work/EG4X20BG256/proj/Briey/Briey_Runs/syn_1
+Copyright (c) 1998-2019 The OpenSSL Project.  All rights reserved.
+This product includes software developed by the OpenSSL Project
+for use in the OpenSSL Toolkit (http://www.openssl.org/)
+Copyright (C) 1995-1998 Eric Young (eay@cryptsoft.com)
+All rights reserved.
+This product includes cryptographic software written by Eric Young (eay@cryptsoft.com)
+USR-6001 WARNING: No ports matched 'get_ports sys'
+USR-6001 WARNING: No ports matched 'get_ports sys'
+USR-6001 WARNING: No ports matched 'get_ports sysclk'
+USR-6001 WARNING: No ports matched 'get_ports sysclk'
+GUI-5005 WARNING: Unknown file icon ...
+GUI-5005 WARNING: Unknown file icon ...
+PRJ-8816 ERROR: Step opt_gate is already run.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+USR-8122 CRITICAL-WARNING: Design is unavailable. Please import a netlist first.
+USR-8122 CRITICAL-WARNING: Design is unavailable. Please import a netlist first.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8001 ERROR: syn_1 exit with code -1073741819. Check the corresponding run log or contact technical support.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-8816 ERROR: Step opt_gate is already run.
+PRJ-5303 WARNING: Run syn_1 failed.
+KIT-5626 WARNING: ChipWatcher fails to identify the launching clock for net reset_n, maybe it is clock net, timing undriven or another unexpected scenario, please specify a trigger clock net manually.
+PRJ-5303 WARNING: Run phy_1 failed.
+GUI-8501 ERROR: Code verification failed. The bit file does not match with chipwatcher design.

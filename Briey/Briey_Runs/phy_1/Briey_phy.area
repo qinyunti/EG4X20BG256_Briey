@@ -1,0 +1,202 @@
+standard
+***Report Model: top Device: EG4X20BG256***
+
+IO Statistics
+#IO                        57   out of    188   30.32%
+  #input                    7
+  #output                  26
+  #inout                   24
+
+Utilization Statistics
+#lut                     5303   out of  19600   27.06%
+#reg                     4025   out of  19600   20.54%
+#le                      6027
+  #lut only              2002   out of   6027   33.22%
+  #reg only               724   out of   6027   12.01%
+  #lut&reg               3301   out of   6027   54.77%
+#bram                      25   out of     64   39.06%
+  #bram9k                  25
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        4   out of     29   13.79%
+#pad                       57   out of    188   30.32%
+  #ireg                    17
+  #oreg                    46
+  #treg                     0
+#pll                        1   out of      4   25.00%
+#gclk                       3   out of     16   18.75%
+#csb                        0   out of      2    0.00%
+
+
+Detailed IO Report
+
+       Name         Direction    Location    IOStandard    IOType    DriveStrength    PullType     PackReg     DiffResistor  
+  core_interrupt      INPUT        F15        LVCMOS33      PAD           N/A          PULLUP       NONE           NONE      
+     jtag_tck         INPUT        F14        LVCMOS33      PAD           N/A          PULLUP       NONE           NONE      
+     jtag_tdi         INPUT        D16        LVCMOS33      PAD           N/A          PULLUP       IREG           NONE      
+     jtag_tms         INPUT        D14        LVCMOS33      PAD           N/A          PULLUP       NONE           NONE      
+     reset_n          INPUT        F10        LVCMOS33      PAD           N/A          PULLUP       NONE           NONE      
+     sys_clk          INPUT         H3        LVCMOS33      PAD           N/A           NONE        NONE           NONE      
+     uart_rxd         INPUT         P8        LVCMOS33      PAD           N/A          PULLUP       NONE           NONE      
+     jtag_tdo        OUTPUT        F13        LVCMOS33      PAD            8            NONE        OREG           NONE      
+       led           OUTPUT         H4        LVCMOS33      PAD            8            NONE        NONE           NONE      
+  sdram_addr[12]     OUTPUT         D6        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[11]     OUTPUT         F7        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[10]     OUTPUT        A11        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[9]      OUTPUT         E7        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[8]      OUTPUT         E8        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[7]      OUTPUT         D8        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[6]      OUTPUT         D9        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[5]      OUTPUT         C8        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[4]      OUTPUT        E10        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[3]      OUTPUT        E11        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[2]      OUTPUT         F9        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[1]      OUTPUT        C10        LVCMOS33      PAD            8            NONE        OREG           NONE      
+  sdram_addr[0]      OUTPUT        C11        LVCMOS33      PAD            8            NONE        OREG           NONE      
+   sdram_ba[1]       OUTPUT        B10        LVCMOS33      PAD            8            NONE        OREG           NONE      
+   sdram_ba[0]       OUTPUT        A10        LVCMOS33      PAD            8            NONE        OREG           NONE      
+   sdram_cas_n       OUTPUT         A8        LVCMOS33      PAD            8            NONE        OREG           NONE      
+    sdram_cke        OUTPUT         C6        LVCMOS33      PAD            8            NONE        NONE           NONE      
+    sdram_clk        OUTPUT         E6        LVCMOS33      PAD            8            NONE        NONE           NONE      
+    sdram_cs_n       OUTPUT         C9        LVCMOS33      PAD            8            NONE        NONE           NONE      
+   sdram_dqm[1]      OUTPUT         C5        LVCMOS33      PAD            8            NONE        OREG           NONE      
+   sdram_dqm[0]      OUTPUT         A7        LVCMOS33      PAD            8            NONE        OREG           NONE      
+   sdram_ras_n       OUTPUT         A9        LVCMOS33      PAD            8            NONE        OREG           NONE      
+    sdram_we_n       OUTPUT         B8        LVCMOS33      PAD            8            NONE        OREG           NONE      
+     uart_txd        OUTPUT         P9        LVCMOS33      PAD            8            NONE        OREG           NONE      
+     gpio[7]          INOUT        F16        LVCMOS33      PAD            8           PULLUP       OREG           NONE      
+     gpio[6]          INOUT        G14        LVCMOS33      PAD            8           PULLUP       OREG           NONE      
+     gpio[5]          INOUT        G16        LVCMOS33      PAD            8           PULLUP       OREG           NONE      
+     gpio[4]          INOUT        H15        LVCMOS33      PAD            8           PULLUP       OREG           NONE      
+     gpio[3]          INOUT        H16        LVCMOS33      PAD            8           PULLUP       OREG           NONE      
+     gpio[2]          INOUT        G12        LVCMOS33      PAD            8           PULLUP       OREG           NONE      
+     gpio[1]          INOUT        H11        LVCMOS33      PAD            8           PULLUP       OREG           NONE      
+     gpio[0]          INOUT        H13        LVCMOS33      PAD            8           PULLUP       OREG           NONE      
+   sdram_dq[15]       INOUT         B2        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[14]       INOUT         A2        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[13]       INOUT         C1        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[12]       INOUT         B1        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[11]       INOUT         D1        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[10]       INOUT         C2        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[9]        INOUT         C3        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[8]        INOUT         D5        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[7]        INOUT         C7        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[6]        INOUT         A6        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[5]        INOUT         B6        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[4]        INOUT         A5        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[3]        INOUT         B5        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[2]        INOUT         A4        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[1]        INOUT         A3        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+   sdram_dq[0]        INOUT         B3        LVCMOS33      PAD            8            NONE      IREG;OREG        NONE      
+
+Report Clock Domain Luts:
+
+-----------------------------------------------------------------------------------------------------------------------------
+  Index   |  Name                    |  Frequency   |  LUT As Logic   |  LUT As Shifter   |  LUT As Dram   |  BRAM   |  DSP
+-----------------------------------------------------------------------------------------------------------------------------
+  #1      |  config_inst.jtck        |  10MHz       |  38             |  0                |  0             |  0      |  0
+  #2      |  jtag_tck                |  10MHz       |  60             |  0                |  0             |  0      |  0
+  #3      |  u_pll/pll_inst.clkc[0]  |  50MHz       |  2484           |  0                |  66            |  25     |  4
+-----------------------------------------------------------------------------------------------------------------------------
+
+Clock Resource Statistics
+Index     ClockNet                                                                                                         Type               DriverType         Driver                  Clk/Fanout
+#1        u_pll/clk0_buf                                                                                                   Global             pll                u_pll/pll_inst.clkc0    2274/2275
+#2        cwc_jtck                                                                                                         Global             config             config_inst.jtck        159/159
+#3        u_briey/axi_core_cpu/debugTransportModuleJtagTap_1/logic_systemLogic_bus_rsp_ccToggle/bufferCC_10/io_jtag_tck    Global             io                 jtag_tck_syn_4.di       153/155
+#4        sys_clk_dup_1                                                                                                    ClockRouting       io                 sys_clk_syn_2.di        1/1
+
+Report Hierarchy Area:
++------------------------------------------------------------------------------------------------------------------------------------------------+
+|Instance                                                     |Module                      |le      |lut     |ripple  |seq     |bram    |dsp     |
++------------------------------------------------------------------------------------------------------------------------------------------------+
+|top                                                          |top                         |6027    |4927    |376     |4088    |25      |4       |
+|  u_briey                                                    |Briey                       |5119    |4435    |300     |3271    |24      |4       |
+|    apb3Router_1                                             |Apb3Router                  |83      |83      |0       |13      |0       |0       |
+|    axi4ReadOnlyDecoder_1                                    |Axi4ReadOnlyDecoder         |35      |30      |5       |18      |0       |0       |
+|      errorSlave                                             |Axi4ReadOnlyErrorSlave      |12      |7       |5       |9       |0       |0       |
+|    axi_apbBridge                                            |Axi4SharedToApb3Bridge      |41      |41      |0       |29      |0       |0       |
+|    axi_apbBridge_io_axi_arbiter                             |Axi4SharedArbiter_2         |10      |10      |0       |9       |0       |0       |
+|      cmdRouteFork_throwWhen_translated_fifo                 |StreamFifoLowLatency_1      |8       |8       |0       |7       |0       |0       |
+|        fifo                                                 |StreamFifo_3                |8       |8       |0       |7       |0       |0       |
+|    axi_core_cpu                                             |VexRiscv                    |3249    |2838    |176     |1971    |16      |4       |
+|      IBusCachedPlugin_cache                                 |InstructionCache            |129     |98      |5       |100     |6       |0       |
+|      dataCache_1                                            |DataCache                   |129     |123     |5       |68      |6       |0       |
+|      debugModule_1                                          |DebugModule                 |197     |155     |5       |127     |0       |0       |
+|      debugTransportModuleJtagTap_1                          |DebugTransportModuleJtagTap |324     |231     |0       |297     |0       |0       |
+|        logic_jtagLogic_dmiCmd_ccToggle                      |FlowCCByToggle              |42      |18      |0       |42      |0       |0       |
+|          inputArea_target_buffercc                          |BufferCC_3                  |3       |0       |0       |3       |0       |0       |
+|        logic_systemLogic_bus_rsp_ccToggle                   |FlowCCByToggle_1            |67      |40      |0       |67      |0       |0       |
+|          bufferCC_10                                        |BufferCC_4                  |2       |0       |0       |2       |0       |0       |
+|          inputArea_target_buffercc                          |BufferCC_5                  |3       |0       |0       |3       |0       |0       |
+|      resetCtrl_axiReset_buffercc                            |BufferCC_6                  |4       |4       |0       |4       |0       |0       |
+|    axi_gpioACtrl                                            |Apb3Gpio                    |30      |22      |0       |28      |0       |0       |
+|      io_gpio_read_buffercc                                  |BufferCC                    |15      |12      |0       |15      |0       |0       |
+|    axi_ram                                                  |Axi4SharedOnChipRam         |66      |54      |12      |36      |8       |0       |
+|    axi_ram_io_axi_arbiter                                   |Axi4SharedArbiter           |12      |12      |0       |11      |0       |0       |
+|      cmdArbiter                                             |StreamArbiter               |2       |2       |0       |2       |0       |0       |
+|      cmdRouteFork_throwWhen_translated_fifo                 |StreamFifoLowLatency_1      |8       |8       |0       |7       |0       |0       |
+|        fifo                                                 |StreamFifo_3                |8       |8       |0       |7       |0       |0       |
+|    axi_sdramCtrl                                            |Axi4SharedSdramCtrl         |360     |320     |24      |212     |0       |0       |
+|      ctrl                                                   |SdramCtrl                   |281     |261     |12      |157     |0       |0       |
+|        chip_backupIn_fifo                                   |StreamFifoLowLatency        |36      |36      |0       |5       |0       |0       |
+|          fifo                                               |StreamFifo                  |36      |36      |0       |5       |0       |0       |
+|    axi_sdramCtrl_io_axi_arbiter                             |Axi4SharedArbiter_1         |18      |18      |0       |12      |0       |0       |
+|      cmdArbiter                                             |StreamArbiter_1             |2       |2       |0       |2       |0       |0       |
+|      cmdRouteFork_throwWhen_translated_fifo                 |StreamFifoLowLatency_1      |14      |14      |0       |9       |0       |0       |
+|        fifo                                                 |StreamFifo_3                |14      |14      |0       |9       |0       |0       |
+|    axi_timerCtrl                                            |PinsecTimerCtrl             |255     |198     |53      |229     |0       |0       |
+|      interruptCtrl_1                                        |InterruptCtrl               |14      |14      |0       |9       |0       |0       |
+|      io_external_buffercc                                   |BufferCC_1                  |3       |3       |0       |3       |0       |0       |
+|      timerB                                                 |Timer_1                     |20      |11      |9       |18      |0       |0       |
+|      timerC                                                 |Timer_1                     |20      |11      |9       |18      |0       |0       |
+|      prescaler_1                                            |Prescaler                   |18      |9       |9       |16      |0       |0       |
+|      timerA                                                 |Timer                       |34      |17      |17      |32      |0       |0       |
+|      timerD                                                 |Timer_1                     |18      |9       |9       |16      |0       |0       |
+|    axi_uartCtrl                                             |Apb3UartCtrl                |290     |268     |21      |146     |0       |0       |
+|      bridge_write_streamUnbuffered_queueWithOccupancy       |StreamFifo_1                |43      |43      |0       |28      |0       |0       |
+|      uartCtrl_1                                             |UartCtrl                    |145     |130     |15      |65      |0       |0       |
+|        rx                                                   |UartCtrlRx                  |65      |61      |4       |29      |0       |0       |
+|        tx                                                   |UartCtrlTx                  |35      |35      |0       |13      |0       |0       |
+|      uartCtrl_1_io_read_queueWithOccupancy                  |StreamFifo_1                |49      |46      |3       |23      |0       |0       |
+|    dbus_axi_decoder                                         |Axi4SharedDecoder           |51      |46      |5       |28      |0       |0       |
+|      errorSlave                                             |Axi4SharedErrorSlave        |22      |17      |5       |11      |0       |0       |
+|    debugAsyncReset_buffercc                                 |BufferCC_8                  |2       |0       |0       |2       |0       |0       |
+|    io_asyncReset_buffercc                                   |BufferCC_7                  |1       |1       |0       |1       |0       |0       |
+|  u_pll                                                      |PLL_0                       |0       |0       |0       |0       |0       |0       |
+|  auto_created_cwc1                                          |auto_created_cwc1           |451     |254     |67      |338     |1       |0       |
+|    wrapper_cwc_top                                          |                            |451     |254     |67      |338     |1       |0       |
+|      U_cwc                                                  |                            |394     |230     |67      |281     |0       |0       |
+|        CAPT_CTRL_NOT_EXIST$U_emb_ctrl                       |                            |116     |76      |35      |62      |0       |0       |
+|        U_cwc_bus_top                                        |                            |70      |66      |0       |70      |0       |0       |
+|          CWC_BUS_DETECTOR[0]$NON_BUS_DETECTOR$U_cwc_bus_det |                            |9       |9       |0       |9       |0       |0       |
+|          CWC_BUS_DETECTOR[1]$NON_BUS_DETECTOR$U_cwc_bus_det |                            |9       |9       |0       |9       |0       |0       |
+|          CWC_BUS_DETECTOR[2]$NON_BUS_DETECTOR$U_cwc_bus_det |                            |16      |12      |0       |16      |0       |0       |
+|          CWC_BUS_DETECTOR[3]$NON_BUS_DETECTOR$U_cwc_bus_det |                            |14      |14      |0       |14      |0       |0       |
+|          CWC_BUS_DETECTOR[4]$NON_BUS_DETECTOR$U_cwc_bus_det |                            |8       |8       |0       |8       |0       |0       |
+|          CWC_BUS_DETECTOR[5]$NON_BUS_DETECTOR$U_cwc_bus_det |                            |14      |14      |0       |14      |0       |0       |
+|      U_cwc_ram                                              |                            |0       |0       |0       |0       |1       |0       |
+|      CAPTURE_CTRL_NOT_EXIST$watch_pipe                      |                            |37      |19      |0       |37      |0       |0       |
+|      status_pipe                                            |                            |16      |1       |0       |16      |0       |0       |
+|  debug_hub_top                                              |slave_debug_hub             |439     |229     |0       |400     |0       |0       |
+|    u_debughub                                               |                            |439     |229     |0       |400     |0       |0       |
+|      U_tap                                                  |                            |15      |11      |0       |7       |0       |0       |
+|      slave_gen[0]$U_handshake_sync_ctrl_k                   |                            |123     |45      |0       |122     |0       |0       |
+|        U_handshake_sync                                     |                            |11      |6       |0       |10      |0       |0       |
+|      slave_gen[0]$U_handshake_sync_stat_k                   |                            |60      |5       |0       |59      |0       |0       |
+|        U_handshake_sync                                     |                            |11      |3       |0       |10      |0       |0       |
+|      slave_gen[0]$U_register_k                              |                            |182     |157     |0       |153     |0       |0       |
++------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
+DataNet Average Fanout:
+
+   Index     Fanout    Nets  
+    #1         1       4477  
+    #2         2       1746  
+    #3         3       737   
+    #4         4       324   
+    #5        5-10     538   
+    #6       11-50     344   
+    #7       51-100     14   
+  Average     2.94           

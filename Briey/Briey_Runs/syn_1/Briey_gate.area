@@ -1,0 +1,94 @@
+standard
+***Report Model: top Device: EG4X20BG256***
+
+IO Statistics
+#IO                        57   out of    188   30.32%
+  #input                    7
+  #output                  26
+  #inout                   24
+
+LUT Statistics
+#Total_luts              3756
+  #lut4                  2500
+  #lut5                  1053
+  #lut6                     0
+  #lut5_mx41              203
+  #lut4_alu1b               0
+
+Utilization Statistics
+#lut                     4476   out of  19600   22.84%
+#reg                     3259   out of  19600   16.63%
+#bram                      24   out of     64   37.50%
+  #bram9k                  24
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        4   out of     29   13.79%
+#pad                       57   out of    188   30.32%
+  #ireg                    17
+  #oreg                    46
+  #treg                     0
+#pll                        1   out of      4   25.00%
+#gclk                       1   out of     16    6.25%
+#csb                        0   out of      2    0.00%
+
+Report Hierarchy Area:
++---------------------------------------------------------------------------------------------------------------------------------+
+|Instance                                               |Module                      |lut     |ripple  |seq     |bram    |dsp     |
++---------------------------------------------------------------------------------------------------------------------------------+
+|top                                                    |top                         |4167    |309     |3322    |24      |4       |
+|  u_briey                                              |Briey                       |4158    |300     |3243    |24      |4       |
+|    apb3Router_1                                       |Apb3Router                  |150     |0       |2       |0       |0       |
+|    axi4ReadOnlyDecoder_1                              |Axi4ReadOnlyDecoder         |37      |5       |15      |0       |0       |
+|      errorSlave                                       |Axi4ReadOnlyErrorSlave      |7       |5       |9       |0       |0       |
+|    axi_apbBridge                                      |Axi4SharedToApb3Bridge      |2       |0       |35      |0       |0       |
+|    axi_apbBridge_io_axi_arbiter                       |Axi4SharedArbiter_2         |13      |0       |8       |0       |0       |
+|      cmdRouteFork_throwWhen_translated_fifo           |StreamFifoLowLatency_1      |11      |0       |6       |0       |0       |
+|        fifo                                           |StreamFifo_3                |11      |0       |6       |0       |0       |
+|    axi_core_cpu                                       |VexRiscv                    |2744    |176     |1953    |16      |4       |
+|      IBusCachedPlugin_cache                           |InstructionCache            |118     |5       |110     |6       |0       |
+|      dataCache_1                                      |DataCache                   |168     |5       |69      |6       |0       |
+|      debugModule_1                                    |DebugModule                 |182     |5       |133     |0       |0       |
+|      debugTransportModuleJtagTap_1                    |DebugTransportModuleJtagTap |118     |0       |310     |0       |0       |
+|        logic_jtagLogic_dmiCmd_ccToggle                |FlowCCByToggle              |2       |0       |44      |0       |0       |
+|          inputArea_target_buffercc                    |BufferCC_3                  |0       |0       |2       |0       |0       |
+|        logic_systemLogic_bus_rsp_ccToggle             |FlowCCByToggle_1            |2       |0       |71      |0       |0       |
+|          bufferCC_10                                  |BufferCC_4                  |0       |0       |2       |0       |0       |
+|          inputArea_target_buffercc                    |BufferCC_5                  |0       |0       |2       |0       |0       |
+|      resetCtrl_axiReset_buffercc                      |BufferCC_6                  |0       |0       |2       |0       |0       |
+|    axi_gpioACtrl                                      |Apb3Gpio                    |3       |0       |32      |0       |0       |
+|      io_gpio_read_buffercc                            |BufferCC                    |0       |0       |16      |0       |0       |
+|    axi_ram                                            |Axi4SharedOnChipRam         |65      |12      |30      |8       |0       |
+|    axi_ram_io_axi_arbiter                             |Axi4SharedArbiter           |16      |0       |11      |0       |0       |
+|      cmdArbiter                                       |StreamArbiter               |3       |0       |3       |0       |0       |
+|      cmdRouteFork_throwWhen_translated_fifo           |StreamFifoLowLatency_1      |11      |0       |6       |0       |0       |
+|        fifo                                           |StreamFifo_3                |11      |0       |6       |0       |0       |
+|    axi_sdramCtrl                                      |Axi4SharedSdramCtrl         |266     |24      |218     |0       |0       |
+|      ctrl                                             |SdramCtrl                   |219     |12      |161     |0       |0       |
+|        chip_backupIn_fifo                             |StreamFifoLowLatency        |35      |0       |4       |0       |0       |
+|          fifo                                         |StreamFifo                  |35      |0       |4       |0       |0       |
+|    axi_sdramCtrl_io_axi_arbiter                       |Axi4SharedArbiter_1         |16      |0       |11      |0       |0       |
+|      cmdArbiter                                       |StreamArbiter_1             |3       |0       |3       |0       |0       |
+|      cmdRouteFork_throwWhen_translated_fifo           |StreamFifoLowLatency_1      |11      |0       |6       |0       |0       |
+|        fifo                                           |StreamFifo_3                |11      |0       |6       |0       |0       |
+|    axi_timerCtrl                                      |PinsecTimerCtrl             |187     |53      |226     |0       |0       |
+|      interruptCtrl_1                                  |InterruptCtrl               |28      |0       |4       |0       |0       |
+|      io_external_buffercc                             |BufferCC_1                  |0       |0       |4       |0       |0       |
+|      prescaler_1                                      |Prescaler                   |11      |9       |16      |0       |0       |
+|      timerA                                           |Timer                       |20      |17      |33      |0       |0       |
+|      timerB                                           |Timer_1                     |43      |9       |17      |0       |0       |
+|      timerC                                           |Timer_1                     |24      |9       |17      |0       |0       |
+|      timerD                                           |Timer_1                     |24      |9       |17      |0       |0       |
+|    axi_uartCtrl                                       |Apb3UartCtrl                |236     |21      |147     |0       |0       |
+|      bridge_write_streamUnbuffered_queueWithOccupancy |StreamFifo_1                |45      |0       |24      |0       |0       |
+|      uartCtrl_1                                       |UartCtrl                    |114     |15      |66      |0       |0       |
+|        rx                                             |UartCtrlRx                  |54      |4       |35      |0       |0       |
+|          io_rxd_buffercc                              |BufferCC_2                  |0       |0       |2       |0       |0       |
+|        tx                                             |UartCtrlTx                  |23      |0       |10      |0       |0       |
+|      uartCtrl_1_io_read_queueWithOccupancy            |StreamFifo_1                |45      |3       |24      |0       |0       |
+|    dbus_axi_decoder                                   |Axi4SharedDecoder           |95      |5       |22      |0       |0       |
+|      errorSlave                                       |Axi4SharedErrorSlave        |18      |5       |11      |0       |0       |
+|    debugAsyncReset_buffercc                           |BufferCC_8                  |0       |0       |2       |0       |0       |
+|    io_asyncReset_buffercc                             |BufferCC_7                  |0       |0       |2       |0       |0       |
+|    io_coreInterrupt_buffercc                          |BufferCC_6                  |0       |0       |2       |0       |0       |
+|  u_pll                                                |PLL_0                       |0       |0       |0       |0       |0       |
++---------------------------------------------------------------------------------------------------------------------------------+

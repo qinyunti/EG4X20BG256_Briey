@@ -1,0 +1,23 @@
+Location         : E:\work\EG4X20BG256\proj\Briey\Briey_Runs\syn_1
+Running with     : Tang Dynasty Release_2026.2
+                   Copyright (c) 2012-2026 Anlogic Inc.
+Top Model        : top
+Device           : EG4X20BG256
+Speed            : NA
+
+Timing Mode      : basic
+Setup            : WNS  3721ps  TNS        0ps  NUM_FEPS     0
+Hold             : WNS 2147483647ps  TNS        0ps  NUM_FEPS     0
+
+Flow Statistics  :
+--------------------------------------------------------------------------------------------------
+     command     |  #calls  |  wall time  |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
+--------------------------------------------------------------------------------------------------
+  optimize_gate  |    1     |  52s(72%)   |    55(72%)    |        381        |        381        
+  optimize_rtl   |    1     |  20s(27%)   |    21(27%)    |        258        |        277        
+  import_device  |    1     |   0s(0%)    |     0(0%)     |        87         |        87         
+    read_adc     |    1     |   0s(0%)    |     0(0%)     |        233        |        233        
+    read_sdc     |    1     |   0s(0%)    |     0(0%)     |        233        |        233        
+--------------------------------------------------------------------------------------------------
+      total      |    5     |    1m12s    |      76       |        381        |        381        
+--------------------------------------------------------------------------------------------------

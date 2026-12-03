@@ -1,0 +1,6 @@
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in rtl/Briey.v(8979)
+PRJ-5303 WARNING: Run syn_1 failed.
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in rtl/Briey.v(8979)
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in rtl/Briey.v(8979)
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in rtl/Briey.v(8979)
+PRJ-8816 ERROR: Step opt_gate is already run.

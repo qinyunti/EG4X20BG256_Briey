@@ -1,0 +1,26 @@
+============================================================
+   TD Release_2026.2
+   Copyright (c) 2012-2026 Anlogic Inc.
+   Executable = C:/Anlogic/TD_Release_2026.2.210.850/bin/run.exe
+   Build number = 6.2.3.210850
+   Built at =   11:35:58 Aug 19 2026
+   Run by =     qinyu
+   Run Date =   Wed Dec  2 23:08:18 2026
+
+   Run on =     LHJ
+============================================================
+Copyright (c) 1998-2019 The OpenSSL Project.  All rights reserved.
+This product includes software developed by the OpenSSL Project
+for use in the OpenSSL Toolkit (http://www.openssl.org/)
+Copyright (C) 1995-1998 Eric Young (eay@cryptsoft.com)
+All rights reserved.
+This product includes cryptographic software written by Eric Young (eay@cryptsoft.com)
+SYN-5014 WARNING: Port "jtdi" in model chip_watcher01_tap(LUT1_NUM=8) is either unconnected or has no load.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$slave_rst_sync1_reg" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$slave_rst_sync2_reg" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/U_tap/rst_ff0_reg" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/U_tap/rst_ff1_reg" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$U_register_k/ctrl_sel_cnt_reg[1]" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$U_register_k/ctrl_sel_cnt_reg[2]" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$U_register_k/stat_sel_cnt_reg[1]" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_debughub/slave_gen[0]$U_register_k/stat_sel_cnt_reg[2]" in C:\Anlogic\TD_Release_2026.2.210.850\ip/apm/apm_cwc/apm_debughub.sv(0) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.

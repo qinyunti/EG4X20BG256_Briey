@@ -1,0 +1,825 @@
+============================================================
+   TD Release_2026.2
+   Copyright (c) 2012-2026 Anlogic Inc.
+   Executable = C:/Anlogic/TD_Release_2026.2.210.850/bin/run.exe
+   Build number = 6.2.3.210850
+   Built at =   11:35:58 Aug 19 2026
+   Run by =     qinyu
+   Run Date =   Wed Dec  2 23:06:14 2026
+
+   Run on =     LHJ
+============================================================
+RUN-1002 : start command "source_tcl ./settings.cfg"
+PRJ-1001 : Finish executing settings.cfg
+RUN-1002 : start command "import_device eagle_20.db -package EG4X20BG256"
+RUN-1001 : Using default speed grade: NA
+ARC-1001 : Device Initialization.
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :            OPTION            |          IO          |   SETTING   
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :   cso_b/cclk/mosi/miso/dout  |  T3/R11/T10/P10/M14  |    gpio    
+ARC-1001 :             done             |         P13          |    gpio    
+ARC-1001 :           program_b          |          T2          |  dedicate  
+ARC-1001 :        tdi/tms/tck/tdo       |   C12/A15/C14/E14    |  dedicate  
+ARC-1001 : ------------------------------------------------------------------
+ARC-1004 : Device setting, marked 5 dedicate IOs in total.
+RUN-1002 : start command "open_project Briey.prj"
+RUN-1002 : start command "commit_param -step design"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Design Property
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :       Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :   default_reg_initial  |    auto    |       auto       |        
+RUN-1001 :    hdl_warning_level   |   normal   |      normal      |        
+RUN-1001 :      tcl_afterstep     |            |                  |        
+RUN-1001 :     tcl_beforestep     |            |                  |        
+RUN-1001 : ----------------------------------------------------------------
+RUN-1002 : start command "commit_param -step design"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Design Property
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :       Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :   default_reg_initial  |    auto    |       auto       |        
+RUN-1001 :    hdl_warning_level   |   normal   |      normal      |        
+RUN-1001 :      tcl_afterstep     |            |                  |        
+RUN-1001 :     tcl_beforestep     |            |                  |        
+RUN-1001 : ----------------------------------------------------------------
+HDL-1007 : analyze verilog file ../../al_ip/PLL_0/PLL_0.v
+HDL-1007 : undeclared symbol 'PLL_0_open36', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(78)
+HDL-1007 : undeclared symbol 'PLL_0_open44', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(84)
+HDL-1007 : undeclared symbol 'PLL_0_open43', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(84)
+HDL-1007 : undeclared symbol 'PLL_0_open42', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(84)
+HDL-1007 : undeclared symbol 'PLL_0_open41', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(84)
+HDL-1007 : undeclared symbol 'PLL_0_open40', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(84)
+HDL-1007 : undeclared symbol 'PLL_0_open39', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(84)
+HDL-1007 : undeclared symbol 'PLL_0_open38', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(84)
+HDL-1007 : undeclared symbol 'PLL_0_open37', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(84)
+HDL-1007 : undeclared symbol 'PLL_0_open47', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(86)
+HDL-1007 : undeclared symbol 'PLL_0_open46', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(86)
+HDL-1007 : undeclared symbol 'PLL_0_open45', assumed default net type 'wire' in ../../al_ip/PLL_0/PLL_0.v(86)
+HDL-1007 : analyze verilog file ../../rtl/Briey.v
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in ../../rtl/Briey.v(8979)
+HDL-1007 : analyze verilog file ../../rtl/top.v
+PRJ-1401 : Successfully analyzed 3 source files.
+RUN-1002 : start command "commit_param -step design"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Design Property
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :       Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :   default_reg_initial  |    auto    |       auto       |        
+RUN-1001 :    hdl_warning_level   |   normal   |      normal      |        
+RUN-1001 :      tcl_afterstep     |            |                  |        
+RUN-1001 :     tcl_beforestep     |            |                  |        
+RUN-1001 : ----------------------------------------------------------------
+RUN-1002 : start command "elaborate -top top -params "
+HDL-1007 : port 'clk1_out' remains unconnected for this instance in ../../rtl/top.v(46)
+HDL-1007 : elaborate module top in ../../rtl/top.v(3)
+HDL-1007 : elaborate module PLL_0 in ../../al_ip/PLL_0/PLL_0.v(23)
+HDL-1007 : elaborate module EG_LOGIC_BUFG in C:\Anlogic\TD_Release_2026.2.210.850\arch/eagle_macro.v(5)
+HDL-1007 : elaborate module EG_PHY_PLL(FIN="50.000000",CLKC0_DIV=20,CLKC1_DIV=16,CLKC0_ENABLE="ENABLE",CLKC1_ENABLE="ENABLE",FEEDBK_PATH="CLKC0_EXT",STDBY_ENABLE="DISABLE",CLKC0_CPHASE=19,CLKC1_CPHASE=15,GMC_GAIN=4,ICP_CURRENT=13,KVCO=4,LPF_CAPACITOR=1,LPF_RESISTOR=4,SYNC_ENABLE="DISABLE") in C:\Anlogic\TD_Release_2026.2.210.850\arch/eagle_macro.v(889)
+HDL-1007 : elaborate module Briey in ../../rtl/Briey.v(7)
+HDL-1007 : elaborate module BufferCC_7 in ../../rtl/Briey.v(11956)
+HDL-1007 : elaborate module BufferCC_8 in ../../rtl/Briey.v(11932)
+HDL-1007 : elaborate module Axi4SharedOnChipRam in ../../rtl/Briey.v(11570)
+HDL-1007 : extracting RAM for identifier 'ram_symbol0' in ../../rtl/Briey.v(11672)
+HDL-1007 : extracting RAM for identifier 'ram_symbol1' in ../../rtl/Briey.v(11673)
+HDL-1007 : extracting RAM for identifier 'ram_symbol2' in ../../rtl/Briey.v(11674)
+HDL-1007 : extracting RAM for identifier 'ram_symbol3' in ../../rtl/Briey.v(11675)
+HDL-1007 : elaborate module Axi4SharedSdramCtrl in ../../rtl/Briey.v(11093)
+HDL-1007 : elaborate module SdramCtrl in ../../rtl/Briey.v(16072)
+HDL-1007 : elaborate module StreamFifoLowLatency in ../../rtl/Briey.v(18081)
+HDL-1007 : elaborate module StreamFifo in ../../rtl/Briey.v(18232)
+HDL-1007 : extracting RAM for identifier 'logic_ram' in ../../rtl/Briey.v(18283)
+HDL-1007 : elaborate module Axi4SharedToApb3Bridge in ../../rtl/Briey.v(10867)
+HDL-1007 : elaborate module Apb3Gpio in ../../rtl/Briey.v(10775)
+HDL-1007 : elaborate module BufferCC in ../../rtl/Briey.v(16053)
+HDL-1007 : elaborate module PinsecTimerCtrl in ../../rtl/Briey.v(10306)
+HDL-1007 : elaborate module BufferCC_1 in ../../rtl/Briey.v(16027)
+HDL-1007 : elaborate module Prescaler in ../../rtl/Briey.v(16004)
+HDL-1007 : elaborate module Timer in ../../rtl/Briey.v(15958)
+HDL-1007 : elaborate module Timer_1 in ../../rtl/Briey.v(15912)
+HDL-1007 : elaborate module InterruptCtrl in ../../rtl/Briey.v(15885)
+HDL-1007 : elaborate module Apb3UartCtrl in ../../rtl/Briey.v(9887)
+HDL-1007 : elaborate module UartCtrl in ../../rtl/Briey.v(15756)
+HDL-1007 : elaborate module UartCtrlTx in ../../rtl/Briey.v(17841)
+HDL-1007 : elaborate module UartCtrlRx in ../../rtl/Briey.v(17547)
+HDL-1007 : elaborate module BufferCC_2 in ../../rtl/Briey.v(18208)
+HDL-1007 : elaborate module StreamFifo_1 in ../../rtl/Briey.v(15598)
+HDL-1007 : extracting RAM for identifier 'logic_ram' in ../../rtl/Briey.v(15648)
+HDL-1007 : elaborate module VexRiscv in ../../rtl/Briey.v(3382)
+HDL-1007 : extracting RAM for identifier 'RegFilePlugin_regFile' in ../../rtl/Briey.v(4906)
+HDL-1007 : elaborate module InstructionCache in ../../rtl/Briey.v(15297)
+HDL-1007 : extracting RAM for identifier 'banks_0' in ../../rtl/Briey.v(15404)
+HDL-1007 : extracting RAM for identifier 'ways_0_tags' in ../../rtl/Briey.v(15405)
+HDL-1007 : elaborate module DataCache in ../../rtl/Briey.v(14443)
+HDL-1007 : extracting RAM for identifier 'ways_0_tags' in ../../rtl/Briey.v(14657)
+HDL-1007 : extracting RAM for identifier 'ways_0_data_symbol0' in ../../rtl/Briey.v(14658)
+HDL-1007 : extracting RAM for identifier 'ways_0_data_symbol1' in ../../rtl/Briey.v(14659)
+HDL-1007 : extracting RAM for identifier 'ways_0_data_symbol2' in ../../rtl/Briey.v(14660)
+HDL-1007 : extracting RAM for identifier 'ways_0_data_symbol3' in ../../rtl/Briey.v(14661)
+HDL-5343 WARNING: system task 'display' is ignored for synthesis in ../../rtl/Briey.v(15269)
+HDL-1007 : elaborate module BufferCC_6 in ../../rtl/Briey.v(14424)
+HDL-1007 : elaborate module DebugModule in ../../rtl/Briey.v(13404)
+HDL-1007 : extracting RAM for identifier 'logic_progbufX_mem' in ../../rtl/Briey.v(13623)
+HDL-1007 : elaborate module DebugTransportModuleJtagTap in ../../rtl/Briey.v(12423)
+HDL-1007 : elaborate module FlowCCByToggle in ../../rtl/Briey.v(17483)
+HDL-1007 : elaborate module BufferCC_3 in ../../rtl/Briey.v(18182)
+HDL-1007 : elaborate module FlowCCByToggle_1 in ../../rtl/Briey.v(17397)
+HDL-1007 : elaborate module BufferCC_4 in ../../rtl/Briey.v(18158)
+HDL-1007 : elaborate module BufferCC_5 in ../../rtl/Briey.v(18134)
+HDL-5314 WARNING: net 'IBusCachedPlugin_mmuBus_rsp_bypassTranslation' does not have a driver in ../../rtl/Briey.v(4026)
+HDL-5314 WARNING: net 'DBusCachedPlugin_mmuBus_rsp_bypassTranslation' does not have a driver in ../../rtl/Briey.v(4041)
+HDL-5317 WARNING: input port 'io_cpu_fetch_isRemoved' is not connected on this instance in ../../rtl/Briey.v(5173)
+HDL-5317 WARNING: input port 'io_cpu_writeBack_fence_SW' is not connected on this instance in ../../rtl/Briey.v(5217)
+HDL-1007 : elaborate module Axi4ReadOnlyDecoder in ../../rtl/Briey.v(3191)
+HDL-1007 : elaborate module Axi4ReadOnlyErrorSlave in ../../rtl/Briey.v(12364)
+HDL-1007 : elaborate module Axi4SharedDecoder in ../../rtl/Briey.v(2817)
+HDL-1007 : elaborate module Axi4SharedErrorSlave in ../../rtl/Briey.v(12275)
+HDL-1007 : elaborate module Axi4SharedArbiter in ../../rtl/Briey.v(2489)
+HDL-1007 : elaborate module StreamArbiter in ../../rtl/Briey.v(12181)
+HDL-1007 : elaborate module StreamFifoLowLatency_1 in ../../rtl/Briey.v(12146)
+HDL-1007 : elaborate module StreamFifo_3 in ../../rtl/Briey.v(17303)
+HDL-1007 : elaborate module Axi4SharedArbiter_1 in ../../rtl/Briey.v(2161)
+HDL-1007 : elaborate module StreamArbiter_1 in ../../rtl/Briey.v(12052)
+HDL-1007 : elaborate module Axi4SharedArbiter_2 in ../../rtl/Briey.v(1899)
+HDL-1007 : elaborate module StreamArbiter_2 in ../../rtl/Briey.v(11976)
+HDL-1007 : elaborate module Apb3Decoder in ../../rtl/Briey.v(1849)
+HDL-1007 : elaborate module Apb3Router in ../../rtl/Briey.v(1758)
+HDL-5323 WARNING: input port 'dBus_rsp_payload_last' remains unconnected for this instance in ../../rtl/Briey.v(774)
+HDL-5323 WARNING: input port 'debugAsyncReset' remains unconnected for this instance in ../../rtl/top.v(110)
+HDL-1200 : Current top model is top
+HDL-1100 : Inferred 15 RAMs.
+RUN-1003 : finish command "elaborate -top top -params " in  3.116407s wall, 2.906250s user + 0.156250s system = 3.062500s CPU (98.3%)
+
+RUN-1004 : used memory is 215 MB, reserved memory is 205 MB, peak memory is 215 MB
+RUN-1002 : start command "export_db Briey_elaborate.db"
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported /
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported packer
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported ATMR Setting
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1001 : Exported ChipWatcher
+RUN-1002 : start command "commit_param -step rtl"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Rtl Property
+RUN-1001 : -------------------------------------------------------------------
+RUN-1001 :         Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : -------------------------------------------------------------------
+RUN-1001 :        fix_undriven       |     0      |        0         |        
+RUN-1001 :   gated_clock_conversion  |    off     |       off        |        
+RUN-1001 :         infer_fsm         |    auto    |       auto       |        
+RUN-1001 :         infer_gsr         |    off     |       off        |        
+RUN-1001 :         infer_rom         |     on     |        on        |        
+RUN-1001 :       keep_hierarchy      |    auto    |       auto       |        
+RUN-1001 :        merge_equal        |     on     |        on        |        
+RUN-1001 :      min_control_set      |     8      |        8         |        
+RUN-1001 :       min_ripple_len      |    auto    |       auto       |        
+RUN-1001 :          seq_syn          |     on     |        on        |        
+RUN-1001 :       tcl_afterstep       |            |                  |        
+RUN-1001 :       tcl_beforestep      |            |                  |        
+RUN-1001 : -------------------------------------------------------------------
+RUN-1002 : start command "read_adc ../../top.adc"
+RUN-1002 : start command "set_pin_assignment  core_interrupt   LOCATION = F15; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  gpio[0]   LOCATION = H13; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  gpio[1]   LOCATION = H11; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  gpio[2]   LOCATION = G12; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  gpio[3]   LOCATION = H16; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  gpio[4]   LOCATION = H15; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  gpio[5]   LOCATION = G16; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  gpio[6]   LOCATION = G14; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  gpio[7]   LOCATION = F16; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  jtag_tck   LOCATION = F14; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  jtag_tdi   LOCATION = D16; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  jtag_tdo   LOCATION = F13; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  jtag_tms   LOCATION = D14; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  led   LOCATION = H4; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  reset_n   LOCATION = F10; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[0]   LOCATION = C11; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[10]   LOCATION = A11; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[11]   LOCATION = F7; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[12]   LOCATION = D6; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[1]   LOCATION = C10; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[2]   LOCATION = F9; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[3]   LOCATION = E11; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[4]   LOCATION = E10; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[5]   LOCATION = C8; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[6]   LOCATION = D9; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[7]   LOCATION = D8; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[8]   LOCATION = E8; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_addr[9]   LOCATION = E7; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_ba[0]   LOCATION = A10; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_ba[1]   LOCATION = B10; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_cas_n   LOCATION = A8; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_cke   LOCATION = C6; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_clk   LOCATION = E6; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_cs_n   LOCATION = C9; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[0]   LOCATION = B3; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[10]   LOCATION = C2; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[11]   LOCATION = D1; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[12]   LOCATION = B1; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[13]   LOCATION = C1; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[14]   LOCATION = A2; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[15]   LOCATION = B2; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[1]   LOCATION = A3; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[2]   LOCATION = A4; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[3]   LOCATION = B5; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[4]   LOCATION = A5; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[5]   LOCATION = B6; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[6]   LOCATION = A6; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[7]   LOCATION = C7; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[8]   LOCATION = D5; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dq[9]   LOCATION = C3; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dqm[0]   LOCATION = A7; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_dqm[1]   LOCATION = C5; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_ras_n   LOCATION = A9; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sdram_we_n   LOCATION = B8; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  sys_clk   LOCATION = H3; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  uart_rxd   LOCATION = P8; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  uart_txd   LOCATION = P9; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; SLEWRATE = MED; "
+RUN-1001 : Starting of IO setups legality check.
+RUN-1001 : Starting of IO vref setups legality check.
+RUN-1002 : start command "read_sdc ../../Briey.sdc"
+RUN-1002 : start command "insert_debugger ../../chip_debugger"
+RUN-1002 : start command "optimize_rtl"
+RUN-1001 : Open license file C:\Anlogic\TD_Release_2026.2.210.850\license/Anlogic.lic
+SYN-1001 : Stage 1 | Optimize RTL
+SYN-1001 : Stage 1.1 | Check Design Sanity
+SYN-5014 WARNING: Port "core_interrupt" in model top is either unconnected or has no load.
+SYN-5014 WARNING: Port "resetCtrl_axiReset" in model Apb3Router is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[31]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[30]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[29]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[28]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[27]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[26]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[25]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 WARNING: Port "io_axi_ar_payload_addr[24]" in model Axi4ReadOnlyErrorSlave is either unconnected or has no load.
+SYN-5014 Similar messages will be suppressed.
+SYN-1001 : End Stage 1.1 | Check Design Sanity; Time: 0.062553s wall, 0.031250s user + 0.031250s system = 0.062500s CPU (99.9%); Memory(MB): used = 234, reserved = 341, peak = 234;
+
+SYN-1079 : finish stage Check Design Sanity. Total instances: 32545, Total nets: 61518.
+
+SYN-1001 : Stage 1.2 | Initialize Design
+SYN-1001 : End Stage 1.2 | Initialize Design; Time: 0.744846s wall, 0.734375s user + 0.000000s system = 0.734375s CPU (98.6%); Memory(MB): used = 234, reserved = 341, peak = 234;
+
+SYN-1079 : finish stage Initialize Design. Total instances: 7203, Total nets: 26122.
+
+SYN-1001 : Stage 1.3 | Flatten Module
+SYN-1011 : Flatten model top
+SYN-1050 : Instances selected by 'keep_hierarchy':
+RUN-1001 : ---------------------------------------------------------------------------------------------
+RUN-1001 :           instance           |  keep_hierarchy  |  down_module  |         file(line)         
+RUN-1001 : ---------------------------------------------------------------------------------------------
+RUN-1001 :  u_briey/axi_timerCtrl/i...  |       true       |  BufferCC_1   |  ../../rtl/Briey.v(10380)  
+RUN-1001 :  u_briey/axi_gpioACtrl/i...  |       true       |   BufferCC    |  ../../rtl/Briey.v(10802)  
+RUN-1001 :  u_briey/axi_core_cpu/de...  |       true       |  BufferCC_4   |  ../../rtl/Briey.v(17425)  
+RUN-1001 :  u_briey/axi_core_cpu/de...  |       true       |  BufferCC_5   |  ../../rtl/Briey.v(17431)  
+RUN-1001 :  u_briey/axi_core_cpu/de...  |       true       |  BufferCC_3   |  ../../rtl/Briey.v(17509)  
+RUN-1001 :  u_briey/axi_uartCtrl/ua...  |       true       |  BufferCC_2   |  ../../rtl/Briey.v(17626)  
+RUN-1001 :  u_briey/axi_core_cpu/re...  |       true       |  BufferCC_6   |  ../../rtl/Briey.v(5283)   
+RUN-1001 :  u_briey/io_asyncReset_b...  |       true       |  BufferCC_7   |   ../../rtl/Briey.v(618)   
+RUN-1001 :  u_briey/debugAsyncReset...  |       true       |  BufferCC_8   |   ../../rtl/Briey.v(623)   
+RUN-1001 :  u_briey/io_coreInterrup...  |       true       |  BufferCC_6   |   ../../rtl/Briey.v(808)   
+RUN-1001 : ---------------------------------------------------------------------------------------------
+SYN-1001 : End Stage 1.3 | Flatten Module; Time: 0.531862s wall, 0.531250s user + 0.000000s system = 0.531250s CPU (99.9%); Memory(MB): used = 234, reserved = 341, peak = 234;
+
+SYN-1079 : finish stage Flatten Module. Total instances: 7322, Total nets: 21450.
+
+SYN-1001 : Stage 1.4 | Uniform Instance
+SYN-5013 WARNING: Undriven net: model "top" / net "u_briey/debugAsyncReset" in ../../rtl/Briey.v(10)
+		the net's pin: pin "i" in ../../rtl/Briey.v(623)
+SYN-5013 WARNING: Undriven net: model "top" / net "u_briey/io_coreInterrupt" in ../../rtl/Briey.v(33)
+		the net's pin: pin "i" in ../../rtl/Briey.v(808)
+SYN-5025 WARNING: Using 0 for all undriven pins and nets
+SYN-1001 : End Stage 1.4 | Uniform Instance; Time: 0.167469s wall, 0.171875s user + 0.000000s system = 0.171875s CPU (102.6%); Memory(MB): used = 208, reserved = 206, peak = 234;
+
+SYN-1079 : finish stage Uniform Instance. Total instances: 5244, Total nets: 19361.
+
+SYN-1001 : Stage 1.5 | Optimize Design
+SYN-1066 : Inferred FSM for state register 'u_briey/axi_apbBridge/phase_reg' in module 'top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00              001
+                    01              010
+                    10              100
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u_briey/axi_apbBridge/phase_reg' using encoding 'one_hot' in model 'top'
+SYN-1066 : Inferred FSM for state register 'u_briey/axi_core_cpu/CsrPlugin_dcsr_stepLogic_stateReg_reg' in module 'top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00             0001
+                    01             0010
+                    10             0100
+                    11             1000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u_briey/axi_core_cpu/CsrPlugin_dcsr_stepLogic_stateReg_reg' using encoding 'one_hot' in model 'top'
+SYN-1066 : Inferred FSM for state register 'u_briey/axi_core_cpu/IBusCachedPlugin_injector_port_state_reg' in module 'top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                   000            00001
+                   001            00010
+                   010            00100
+                   011            01000
+                   100            10000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u_briey/axi_core_cpu/IBusCachedPlugin_injector_port_state_reg' using encoding 'one_hot' in model 'top'
+SYN-1066 : Inferred FSM for state register 'u_briey/axi_sdramCtrl/ctrl/frontend_state_reg' in module 'top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00             0001
+                    01             0010
+                    10             0100
+                    11             1000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u_briey/axi_sdramCtrl/ctrl/frontend_state_reg' using encoding 'one_hot' in model 'top'
+SYN-1066 : Inferred FSM for state register 'u_briey/axi_uartCtrl/uartCtrl_1/rx/stateMachine_state_reg' in module 'top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                   000            00001
+                   001            00010
+                   010            00100
+                   011            01000
+                   100            10000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u_briey/axi_uartCtrl/uartCtrl_1/rx/stateMachine_state_reg' using encoding 'one_hot' in model 'top'
+SYN-1057 : Inferred 5 FSM(s)
+SYN-1032 : 18850/444 useful/useless nets, 5075/1 useful/useless insts
+SYN-1021 : Optimized 44 onehot mux instances.
+SYN-1068 : Optimized 5 binary mux instances.
+SYN-1021 : Optimized 1 onehot mux instances.
+SYN-1021 : Optimized 1 onehot mux instances.
+SYN-1016 : Merged 343 instances.
+USR-1002 : Derived clock:  create_generated_clock -name {u_pll/pll_inst.clkc[0]} -source [get_ports {sys_clk}] -multiply_by 1.0000 -duty_cycle 50.0000 [get_pins {u_pll/pll_inst.clkc[0]}]
+TMR-1042 : Timing analysis accelerates with 8 threads.
+SYN-1016 : Merged 336 instances.
+SYN-1001 : End Stage 1.5 | Optimize Design; Time: 5.965395s wall, 6.140625s user + 0.296875s system = 6.437500s CPU (107.9%); Memory(MB): used = 265, reserved = 251, peak = 265;
+
+SYN-1079 : finish stage Optimize Design. Total instances: 12346, Total nets: 13591.
+
+SYN-1001 : Stage 1.6 | Optimize Iteratively
+SYN-1018 : Transformed 2 mux instances.
+SYN-1019 : Optimized 2 mux instances.
+SYN-1021 : Optimized 175 onehot mux instances.
+SYN-1014 : Optimize round 1
+SYN-1044 : Optimized 39 inv instances.
+SYN-1017 : Remove 22 const input seq instances
+SYN-1019 : Optimized 18 mux instances.
+SYN-1020 : Optimized 950 distributor mux.
+SYN-1001 : Optimize 1 less-than instances
+SYN-1019 : Optimized 62 mux instances.
+SYN-1016 : Merged 1890 instances.
+SYN-1015 : Optimize round 1, 5056 better
+SYN-1014 : Optimize round 2
+SYN-1044 : Optimized 17 inv instances.
+SYN-1017 : Remove 8 const input seq instances
+SYN-1019 : Optimized 16 mux instances.
+SYN-1020 : Optimized 8 distributor mux.
+SYN-1019 : Optimized 24 mux instances.
+SYN-1016 : Merged 26 instances.
+SYN-1015 : Optimize round 2, 178 better
+SYN-5123 WARNING: Register "u_briey/axi_sdramCtrl/ctrl/chip_sdram_CASn_reg" in ../../rtl/Briey.v(17155) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_sdramCtrl/ctrl/chip_sdram_WEn_reg" in ../../rtl/Briey.v(17155) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/dBus_cmd_rData_size_reg[0]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/dBus_cmd_rData_size_reg[2]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_arw_rData_len_1_reg[0]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_arw_rData_len_reg[0]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_arw_rData_size_1_reg[1]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/io_output_arw_rData_size_reg[1]" in ../../rtl/Briey.v(1671) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi4ReadOnlyDecoder_1/errorSlave/remaining_reg[0]" in ../../rtl/Briey.v(12409) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi4ReadOnlyDecoder_1/errorSlave/remaining_reg[1]" in ../../rtl/Briey.v(12409) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 Similar messages will be suppressed.
+SYN-3010 : Optimized 7 DFF(s)
+SYN-1014 : Optimize round 1
+SYN-1020 : Optimized 35 distributor mux.
+SYN-1019 : Optimized 1 mux instances.
+SYN-1016 : Merged 104 instances.
+SYN-1015 : Optimize round 1, 181 better
+SYN-1014 : Optimize round 2
+SYN-1044 : Optimized 2 inv instances.
+SYN-1020 : Optimized 5 distributor mux.
+SYN-1016 : Merged 1 instances.
+SYN-1015 : Optimize round 2, 8 better
+SYN-1014 : Optimize round 3
+SYN-1015 : Optimize round 3, 0 better
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/debugTransportModuleJtagTap_1/logic_systemLogic_bus_rsp_ccToggle/bufferCC_10/buffers_0_reg" in ../../rtl/Briey.v(18170) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-5123 WARNING: Register "u_briey/axi_core_cpu/debugTransportModuleJtagTap_1/logic_systemLogic_bus_rsp_ccToggle/bufferCC_10/buffers_1_reg" in ../../rtl/Briey.v(18170) has no initial value. The tool will set its initial value to 1 but this may cause simulation mismatch between RTL and post-synthesis netlist. Please consider setting a valid initial value.
+SYN-1001 : End Stage 1.6 | Optimize Iteratively; Time: 13.321925s wall, 14.171875s user + 0.234375s system = 14.406250s CPU (108.1%); Memory(MB): used = 258, reserved = 251, peak = 277;
+
+SYN-1079 : finish stage Optimize Iteratively. Total instances: 11228, Total nets: 12461.
+
+SYN-1001 : Stage 1.7 | Check Design
+SYN-1001 : End Stage 1.7 | Check Design; Time: 0.007423s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (210.5%); Memory(MB): used = 258, reserved = 252, peak = 277;
+
+SYN-1079 : finish stage Check Design. Total instances: 11228, Total nets: 12461.
+
+SYN-1001 : End Stage 1 | Optimize RTL; Time: 20.806964s wall, 21.796875s user + 0.562500s system = 22.359375s CPU (107.5%); Memory(MB): used = 258, reserved = 252, peak = 277;
+
+SYN-1079 : finish stage Optimize RTL. Total instances: 11228, Total nets: 12461.
+
+RUN-1003 : finish command "optimize_rtl" in  20.860959s wall, 21.843750s user + 0.562500s system = 22.406250s CPU (107.4%)
+
+RUN-1004 : used memory is 258 MB, reserved memory is 252 MB, peak memory is 277 MB
+RUN-1002 : start command "report_area -file Briey_rtl.area"
+RUN-1001 : standard
+***Report Model: top Device: EG4X20BG256***
+
+IO Statistics
+#IO                        56
+  #input                    6
+  #output                  26
+  #inout                   24
+
+Gate Statistics
+#Basic gates             7517
+  #and                    770
+  #nand                     0
+  #or                     771
+  #nor                      0
+  #xor                     60
+  #xnor                     0
+  #buf                      0
+  #not                    565
+  #bufif1                  24
+  #MX21                  1623
+  #FADD                     0
+  #DFF                   3704
+  #LATCH                    0
+#MACRO_ADD                 92
+#MACRO_EQ                 282
+#MACRO_MULT                 4
+#MACRO_MUX               2998
+#MACRO_OTHERS               1
+
+RUN-1002 : start command "export_db Briey_rtl.db"
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported /
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported packer
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported ATMR Setting
+RUN-1001 : Exported timing constraints
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1001 : Exported ChipWatcher
+RUN-1002 : start command "commit_param -step gate"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Gate Property
+RUN-1001 : -----------------------------------------------------------
+RUN-1001 :     Parameters    |  Settings  |  Default Values  |  Note  
+RUN-1001 : -----------------------------------------------------------
+RUN-1001 :     eram_init     |    off     |       off        |        
+RUN-1001 :      map_mode     |    auto    |       auto       |        
+RUN-1001 :    pack_effort    |   medium   |      medium      |        
+RUN-1001 :   pack_seq_in_io  |    auto    |       auto       |        
+RUN-1001 :       report      |  standard  |     standard     |        
+RUN-1001 :   tcl_afterstep   |            |                  |        
+RUN-1001 :   tcl_beforestep  |            |                  |        
+RUN-1001 : -----------------------------------------------------------
+RUN-1002 : start command "optimize_gate -packarea Briey_gate.area"
+RUN-1001 : Open license file C:\Anlogic\TD_Release_2026.2.210.850\license/Anlogic.lic
+SYN-1001 : Stage 2 | Optimize Gate
+SYN-1001 : Stage 2.1 | Map Reg
+SYN-1001 : End Stage 2.1 | Map Reg; Time: 0.092715s wall, 0.093750s user + 0.000000s system = 0.093750s CPU (101.1%); Memory(MB): used = 263, reserved = 326, peak = 280;
+
+SYN-1079 : finish stage Map Reg. Total instances: 11228, Total nets: 12461.
+
+SYN-1001 : Stage 2.2 | Map IO
+SYN-2001 : Map 57 IOs to PADs of model 'top'
+SYN-6021 CRITICAL-WARNING: Please note that the output port "uart_txd"(location P9) is not able to provide continuous high 'Z' state during the configuration loading process. Top ports in both of below cases have the same issue.
+                           1. The ports are assigned at several specific pin locations mentioned in document TN005.
+                           2. The ports are output or bi-directional.
+                           If you have specific requirements for pin state during configuration, you need to either avoid using the pin locations mentioned above or make sure you have both of below settings for these ports.
+                           1. Set PackReg to "LIMITED" in "Tools -> IO Cosntraint" window or with the set_pin_assignment constraint in ADC file.
+                           2. Set auto_clear_en to 1 in the "Control Options" of "Generate Bitstream".
+                           For more information please refer to document TN005.
+SYN-1001 : End Stage 2.2 | Map IO; Time: 0.196658s wall, 0.203125s user + 0.000000s system = 0.203125s CPU (103.3%); Memory(MB): used = 263, reserved = 326, peak = 280;
+
+SYN-1001 : Stage 2.3 | Map Macro
+RUN-1002 : start command "update_pll_param -module top"
+SYN-2501 : Processed 0 LOGIC_BUF instances.
+SYN-2501 : 1 BUFG to GCLK
+SYN-5041 WARNING: Ram Inst: u_briey/axi_core_cpu/debugModule_1/logic_progbufX_mem_syn_11 has wrong RAM_STYLE/ROM_STYLE setting, AUTO is really used in ram inference
+SYN-5041 WARNING: Ram Inst: u_briey/axi_sdramCtrl/ctrl/chip_backupIn_fifo/fifo/logic_ram_syn_12 has wrong RAM_STYLE/ROM_STYLE setting, AUTO is really used in ram inference
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/RegFilePlugin_regFile_syn_12(../../rtl/Briey.v(4906))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/RegFilePlugin_regFile_syn_13(../../rtl/Briey.v(4906))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/IBusCachedPlugin_cache/banks_0_syn_12(../../rtl/Briey.v(15404))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/IBusCachedPlugin_cache/ways_0_tags_syn_12(../../rtl/Briey.v(15405))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_data_symbol0_syn_12(../../rtl/Briey.v(14658))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_data_symbol1_syn_12(../../rtl/Briey.v(14659))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_data_symbol2_syn_12(../../rtl/Briey.v(14660))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_data_symbol3_syn_12(../../rtl/Briey.v(14661))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_core_cpu/dataCache_1/ways_0_tags_syn_12(../../rtl/Briey.v(14657))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u_briey/axi_ram/ram_symbol0_syn_12(../../rtl/Briey.v(11672))" will be ignored since gate eram_init is set to off
+SYN-6562 Similar messages will be suppressed.
+SYN-2571 : Map 4 macro multiplier
+SYN-2571 : Optimize during map_dsp, 0 better
+SYN-1001 : Throwback 347 control mux instances
+SYN-1001 : Generate 4 bigger adders
+SYN-1001 : Convert 4 adder
+SYN-1001 : Optimize 6 adders
+SYN-2501 : Optimize round 1
+SYN-1016 : Merged 912 instances.
+SYN-2501 : Optimize round 1, 2493 better
+SYN-2501 : Optimize round 2
+SYN-2501 : Optimize round 2, 0 better
+SYN-2501 : Optimize round 1
+SYN-2501 : Optimize round 1, 0 better
+TMR-1042 : Timing analysis accelerates with 8 threads.
+SYN-2501 : Map 90 macro adder(s)
+SYN-1019 : Optimized 435 mux instances.
+SYN-1016 : Merged 137 instances.
+SYN-1001 : End Stage 2.3 | Map Macro; Time: 7.297475s wall, 7.656250s user + 0.093750s system = 7.750000s CPU (106.2%); Memory(MB): used = 282, reserved = 274, peak = 282;
+
+SYN-1079 : finish stage Map Macro. Total instances: 14119, Total nets: 15274.
+
+SYN-1001 : Stage 2.4 | Map Gate
+SYN-3001 : Start LUT mapping ...
+RUN-1002 : start command "set_param gate xmapper on"
+SYN-3001 : Collect 3340 PIs, 2118 POs (3 timing unconstrained), 9657 logic instances for mapping process
+SYN-2581 : Mapping with K=6, #lut = 3757 (3.81), #lev = 14 (4.33), #crit_level = 0, #edge = 14313 (#lut includes 203 mux41)
+SYN-3001 : End LUT mapping;  40.976216s wall, 41.218750s user + 0.296875s system = 41.515625s CPU (101.3%)
+
+SYN-1001 : End Stage 2.4 | Map Gate; Time: 41.000038s wall, 41.250000s user + 0.296875s system = 41.546875s CPU (101.3%); Memory(MB): used = 380, reserved = 362, peak = 380;
+
+SYN-1001 : Packing model "top" ...
+SYN-4010 : Pack lib has 59 rtl pack models with 26 top pack blocks
+SYN-1014 : Optimize round 1
+SYN-1015 : Optimize round 1, 0 better
+SYN-4002 : Packing 3259 DFF/LATCH to SEQ ...
+SYN-4009 : Pack 10 carry chain into lslice
+SYN-4007 : Packing 381 adder to BLE ...
+SYN-4008 : Packed 381 adder and 176 SEQ to BLE.
+SYN-4007 : Packing 0 gate4 to BLE ...
+SYN-4008 : Packed 0 gate4 and 0 SEQ to BLE.
+SYN-4013 : Packed 17 DRAM and 16 SEQ.
+RUN-1002 : start command "report_qor -step gate -file gate.qor"
+RUN-1002 : start command "start_timer"
+TMR-2502 : Net delay update with mode: Synthesized
+TMR-1042 : Timing analysis accelerates with 8 threads.
+-----------------------------------------------------------
+| QoR metrics               |         value               |
+-----------------------------------------------------------
+| Timing                    |                             |
+|     Setup WNS             |         3721                |
+|     Setup TNS             |            0                |
+|     Num of violated S-EP  |            0                |
+-----------------------------------------------------------
+| Utilization               |                             |
+|     #registers            |         3067                |
+|     #luts                 |         3553                |
+|     #lut1                 |            4                |
+|     #lut1(~A)             |            4                |
+|     #slices               |          360                |
+|     slices percentage     |        3.67%                |
+|     #RAMs                 |           24                |
+|     #DSPs                 |            4                |
+|     #f7mux                |        0.00%                |
+|     #MACROs               |           53                |
+|     #insts in MACRO       |          360                |
+-----------------------------------------------------------
+| kept_net                  |                             |
+|     #syn_keep             |          132                |
+|     #keep_hier            |           50                |
+|     #dont_touch           |            0                |
+|     #mark_debug           |            0                |
+|     #max_fanout_keep      |            0                |
+|     #async_reg            |            0                |
+-----------------------------------------------------------
+| Top 1% datanet fanout#    |        37.30                |
+| dff(single fanout)->dff   |          390                |
+| dff(single fanout)->dram  |            0                |
+-----------------------------------------------------------
+| Over-quota path num*      |                             |
+|     Total Number          |            0                |
+|     Total Level Slack     |            0                |
+|     Worst Level Slack     |            5                |
+-----------------------------------------------------------
+| Rent**                    |                             |
+-----------------------------------------------------------
+Note*: Over-quota path shows the over-path-level-threshold path number of each clock.
+       The clock will not be shown if no path is with path level over the threshold.
+       The threshold is defined as worst path_margin / 1000ps.
+Note**: Rent shows the rent exponent value of the modules whose rent value exceeds the threshold.
+        Only modules under top are reported, and the threshold is defined as 0.7.
+
+Logic Level Distribution
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Clock                   |  Period             |  0     |  1    |  2    |  3    |  4    |  5    |  6    |  7    |  8    |  9    |  10  |  11  |  12  |  13  |  14
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  jtag_tck                |  100.000ns (10MHz)  |  176   |  71   |  113  |  73   |  42   |  3    |  2    |  0    |  0    |  0    |  0   |  0   |  0   |  0   |  0
+  sys_clk                 |  20.000ns (50MHz)   |  20    |  16   |  0    |  0    |  0    |  0    |  0    |  0    |  0    |  0    |  0   |  0   |  0   |  0   |  0
+  u_pll/pll_inst.clkc[0]  |  20.000ns (50MHz)   |  1953  |  684  |  425  |  459  |  778  |  565  |  197  |  400  |  461  |  149  |  98  |  83  |  10  |  6   |  3
+  Total                   |  NA                 |  2149  |  771  |  538  |  532  |  820  |  568  |  199  |  400  |  461  |  149  |  98  |  83  |  10  |  6   |  3
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Note: The table count the worst 100000 paths, each endpoint count only one time.(6787 paths analyzed)
+
+Hierarchical Rent Exponent Report
++----------------------------------------------------------+
+|Inst      |Model   |Rent     |Cell     |Pin     |Term     |
++----------------------------------------------------------+
+|top       |top     |0.18     |7584     |32405   |21       |
+|  u_briey |Briey_1 |0.36     |7514     |32152   |110      |
++----------------------------------------------------------+
+Note: Cell represents total number of cells inside module; Pin represents total number of pins
+      which have net connection inside module; Term represents total number of PIs and POs of module.
+      Rent represents the relationship between number of terms and number of cells in module.
+      A module with higher rent corresponds to highly connected logic and strong connectivity with others.
+Report gate stage QoR done.
+
+SYN-1001 : The design has 5 dangling syn_keep insts.
+RUN-1003 : finish command "report_qor -step gate -file gate.qor" in  2.420616s wall, 4.578125s user + 0.125000s system = 4.703125s CPU (194.3%)
+
+RUN-1004 : used memory is 380 MB, reserved memory is 362 MB, peak memory is 380 MB
+RUN-1002 : start command "report_area -file Briey_gate.area"
+RUN-1001 : standard
+***Report Model: top Device: EG4X20BG256***
+
+IO Statistics
+#IO                        57   out of    188   30.32%
+  #input                    7
+  #output                  26
+  #inout                   24
+
+LUT Statistics
+#Total_luts              3756
+  #lut4                  2500
+  #lut5                  1053
+  #lut6                     0
+  #lut5_mx41              203
+  #lut4_alu1b               0
+
+Utilization Statistics
+#lut                     4476   out of  19600   22.84%
+#reg                     3259   out of  19600   16.63%
+#bram                      24   out of     64   37.50%
+  #bram9k                  24
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        4   out of     29   13.79%
+#pad                       57   out of    188   30.32%
+  #ireg                    17
+  #oreg                    46
+  #treg                     0
+#pll                        1   out of      4   25.00%
+#gclk                       1   out of     16    6.25%
+#csb                        0   out of      2    0.00%
+
+SYN-1001 : End Stage 2 | Optimize Gate; Time: 52.425411s wall, 54.562500s user + 1.109375s system = 55.671875s CPU (106.2%); Memory(MB): used = 381, reserved = 362, peak = 381;
+
+RUN-1003 : finish command "optimize_gate -packarea Briey_gate.area" in  52.484070s wall, 54.625000s user + 1.109375s system = 55.734375s CPU (106.2%)
+
+RUN-1004 : used memory is 381 MB, reserved memory is 362 MB, peak memory is 381 MB
+RUN-1002 : start command "legalize_phy_inst"
+SYN-1001 : Stage 3 | Legalize Phy Inst
+SYN-1011 : Flatten model top
+SYN-1001 : End Stage 3 | Legalize Phy Inst; Time: 0.057758s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (108.2%); Memory(MB): used = 381, reserved = 362, peak = 381;
+
+RUN-1002 : start command "update_timing"
+RUN-1002 : start command "start_timer"
+RUN-1003 : finish command "update_timing" in  1.099003s wall, 1.656250s user + 0.046875s system = 1.703125s CPU (155.0%)
+
+RUN-1004 : used memory is 381 MB, reserved memory is 362 MB, peak memory is 381 MB
+RUN-1002 : start command "report_timing_status -file Briey_gate.ts"
+RUN-1002 : start command "report_timing_summary -file Briey_gate.timing"
+RUN-1002 : start command "flow_status -file flow.status"
+Location         : E:\work\EG4X20BG256\proj\Briey\Briey_Runs\syn_1
+Running with     : Tang Dynasty Release_2026.2
+                   Copyright (c) 2012-2026 Anlogic Inc.
+Top Model        : top
+Device           : EG4X20BG256
+Speed            : NA
+
+Timing Mode      : basic
+Setup            : WNS  3721ps  TNS        0ps  NUM_FEPS     0
+Hold             : WNS 2147483647ps  TNS        0ps  NUM_FEPS     0
+
+Flow Statistics  :
+RUN-1001 : Flow Statistics:
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :      command     |  #calls  |  wall time  |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :   optimize_gate  |    1     |  52s(72%)   |    55(72%)    |        381        |        381        
+RUN-1001 :   optimize_rtl   |    1     |  20s(27%)   |    21(27%)    |        258        |        277        
+RUN-1001 :   import_device  |    1     |   0s(0%)    |     0(0%)     |        87         |        87         
+RUN-1001 :     read_adc     |    1     |   0s(0%)    |     0(0%)     |        233        |        233        
+RUN-1001 :     read_sdc     |    1     |   0s(0%)    |     0(0%)     |        233        |        233        
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :       total      |    5     |    1m12s    |      76       |        381        |        381        
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1002 : start command "export_db Briey_gate.db"
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported /
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported packer
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported ATMR Setting
+RUN-1001 : Exported timing constraints
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1001 : Exported ChipWatcher
+RUN-1002 : start command "export_flow_status -s read_design -e opt_gate"
+RUN-1002 : start command "flow_status"
+
+Location         : E:\work\EG4X20BG256\proj\Briey\Briey_Runs\syn_1
+Running with     : Tang Dynasty Release_2026.2
+                   Copyright (c) 2012-2026 Anlogic Inc.
+Top Model        : top
+Device           : EG4X20BG256
+Speed            : NA
+
+Timing Mode      : basic
+Setup            : WNS  3721ps  TNS        0ps  NUM_FEPS     0
+Hold             : WNS 2147483647ps  TNS        0ps  NUM_FEPS     0
+
+RUN-1001 : Flow Statistics:
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :      command     |  #calls  |  wall time  |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :   optimize_gate  |    1     |  52s(72%)   |    55(72%)    |        381        |        381        
+RUN-1001 :   optimize_rtl   |    1     |  20s(27%)   |    21(27%)    |        258        |        277        
+RUN-1001 :   import_device  |    1     |   0s(0%)    |     0(0%)     |        87         |        87         
+RUN-1001 :     read_adc     |    1     |   0s(0%)    |     0(0%)     |        233        |        233        
+RUN-1001 :     read_sdc     |    1     |   0s(0%)    |     0(0%)     |        233        |        233        
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :       total      |    5     |    1m12s    |      76       |        381        |        381        
+RUN-1001 : --------------------------------------------------------------------------------------------------

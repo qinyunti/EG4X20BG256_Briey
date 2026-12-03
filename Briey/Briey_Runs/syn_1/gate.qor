@@ -1,0 +1,68 @@
+-----------------------------------------------------------
+| QoR metrics               |         value               |
+-----------------------------------------------------------
+| Timing                    |                             |
+|     Setup WNS             |         3721                |
+|     Setup TNS             |            0                |
+|     Num of violated S-EP  |            0                |
+-----------------------------------------------------------
+| Utilization               |                             |
+|     #registers            |         3067                |
+|     #luts                 |         3553                |
+|     #lut1                 |            4                |
+|     #lut1(~A)             |            4                |
+|     #slices               |          360                |
+|     slices percentage     |        3.67%                |
+|     #RAMs                 |           24                |
+|     #DSPs                 |            4                |
+|     #f7mux                |        0.00%                |
+|     #MACROs               |           53                |
+|     #insts in MACRO       |          360                |
+-----------------------------------------------------------
+| kept_net                  |                             |
+|     #syn_keep             |          132                |
+|     #keep_hier            |           50                |
+|     #dont_touch           |            0                |
+|     #mark_debug           |            0                |
+|     #max_fanout_keep      |            0                |
+|     #async_reg            |            0                |
+-----------------------------------------------------------
+| Top 1% datanet fanout#    |        37.30                |
+| dff(single fanout)->dff   |          390                |
+| dff(single fanout)->dram  |            0                |
+-----------------------------------------------------------
+| Over-quota path num*      |                             |
+|     Total Number          |            0                |
+|     Total Level Slack     |            0                |
+|     Worst Level Slack     |            5                |
+-----------------------------------------------------------
+| Rent**                    |                             |
+-----------------------------------------------------------
+Note*: Over-quota path shows the over-path-level-threshold path number of each clock.
+       The clock will not be shown if no path is with path level over the threshold.
+       The threshold is defined as worst path_margin / 1000ps.
+Note**: Rent shows the rent exponent value of the modules whose rent value exceeds the threshold.
+        Only modules under top are reported, and the threshold is defined as 0.7.
+
+Logic Level Distribution
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Clock                   |  Period             |  0     |  1    |  2    |  3    |  4    |  5    |  6    |  7    |  8    |  9    |  10  |  11  |  12  |  13  |  14
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  jtag_tck                |  100.000ns (10MHz)  |  176   |  71   |  113  |  73   |  42   |  3    |  2    |  0    |  0    |  0    |  0   |  0   |  0   |  0   |  0
+  sys_clk                 |  20.000ns (50MHz)   |  20    |  16   |  0    |  0    |  0    |  0    |  0    |  0    |  0    |  0    |  0   |  0   |  0   |  0   |  0
+  u_pll/pll_inst.clkc[0]  |  20.000ns (50MHz)   |  1953  |  684  |  425  |  459  |  778  |  565  |  197  |  400  |  461  |  149  |  98  |  83  |  10  |  6   |  3
+  Total                   |  NA                 |  2149  |  771  |  538  |  532  |  820  |  568  |  199  |  400  |  461  |  149  |  98  |  83  |  10  |  6   |  3
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Hierarchical Rent Exponent Report
++----------------------------------------------------------+
+|Inst      |Model   |Rent     |Cell     |Pin     |Term     |
++----------------------------------------------------------+
+|top       |top     |0.18     |7584     |32405   |21       |
+|  u_briey |Briey_1 |0.36     |7514     |32152   |110      |
++----------------------------------------------------------+
+Note: Cell represents total number of cells inside module; Pin represents total number of pins
+      which have net connection inside module; Term represents total number of PIs and POs of module.
+      Rent represents the relationship between number of terms and number of cells in module.
+      A module with higher rent corresponds to highly connected logic and strong connectivity with others.
+Report gate stage QoR done.
+

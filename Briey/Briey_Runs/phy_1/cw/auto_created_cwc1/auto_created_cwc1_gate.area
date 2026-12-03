@@ -1,0 +1,49 @@
+standard
+***Report Model: auto_created_cwc1 Device: EG4X20BG256***
+
+IO Statistics
+#IO                       117   out of    188   62.23%
+  #input                   93
+  #output                  24
+  #inout                    0
+
+LUT Statistics
+#Total_luts               172
+  #lut4                   143
+  #lut5                    23
+  #lut6                     0
+  #lut5_mx41                6
+  #lut4_alu1b               0
+
+Utilization Statistics
+#lut                      306   out of  19600    1.56%
+#reg                      329   out of  19600    1.68%
+#bram                       1   out of     64    1.56%
+  #bram9k                   1
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        0   out of     29    0.00%
+#pad                        0   out of    188    0.00%
+#pll                        0   out of      4    0.00%
+#gclk                       0   out of     16    0.00%
+#csb                        0   out of      2    0.00%
+
+Report Hierarchy Area:
++-------------------------------------------------------------------------------------------------------------------------------------+
+|Instance                                                   |Module                      |lut     |ripple  |seq     |bram    |dsp     |
++-------------------------------------------------------------------------------------------------------------------------------------+
+|top                                                        |auto_created_cwc1           |239     |67      |329     |1       |0       |
+|  wrapper_cwc_top                                          |top_cwc_hub                 |239     |67      |329     |1       |0       |
+|    U_cwc                                                  |chip_watcher01_cwc          |234     |67      |273     |0       |0       |
+|      CAPT_CTRL_NOT_EXIST$U_emb_ctrl                       |chip_watcher04_cwc_emb_ctrl |95      |35      |57      |0       |0       |
+|      U_cwc_bus_top                                        |chip_watcher02_cwc_bus_top  |54      |0       |72      |0       |0       |
+|        CWC_BUS_DETECTOR[0]$NON_BUS_DETECTOR$U_cwc_bus_det |chip_watcher03_cwc_bus_det  |9       |0       |12      |0       |0       |
+|        CWC_BUS_DETECTOR[1]$NON_BUS_DETECTOR$U_cwc_bus_det |chip_watcher03_cwc_bus_det  |9       |0       |12      |0       |0       |
+|        CWC_BUS_DETECTOR[2]$NON_BUS_DETECTOR$U_cwc_bus_det |chip_watcher03_cwc_bus_det  |9       |0       |12      |0       |0       |
+|        CWC_BUS_DETECTOR[3]$NON_BUS_DETECTOR$U_cwc_bus_det |chip_watcher03_cwc_bus_det  |9       |0       |12      |0       |0       |
+|        CWC_BUS_DETECTOR[4]$NON_BUS_DETECTOR$U_cwc_bus_det |chip_watcher03_cwc_bus_det  |9       |0       |12      |0       |0       |
+|        CWC_BUS_DETECTOR[5]$NON_BUS_DETECTOR$U_cwc_bus_det |chip_watcher03_cwc_bus_det  |9       |0       |12      |0       |0       |
+|    U_cwc_ram                                              |chip_watcher05_cwc_ram      |1       |0       |0       |1       |0       |
+|    CAPTURE_CTRL_NOT_EXIST$watch_pipe                      |chip_watcher06_pipe         |0       |0       |36      |0       |0       |
+|    status_pipe                                            |chip_watcher06_pipe         |0       |0       |16      |0       |0       |
++-------------------------------------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,18 @@
+HDL-8007 ERROR: cannot find port 'io_debugAsyncReset' on this module in rtl/top.v(107)
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+USR-8052 ERROR: Failed to find pin timer_ext_clear in model top. Either top module is not expected, or it is a multi-bit port's name, or it is just a typo.
+USR-8168 ERROR: set_pin_assignment	{ timer_ext_clear }	{ LOCATION = E15; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; } in top.adc(56) is not a valid ADC command.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'PULLTYPE = PULLUP'.
+GUI-8402 ERROR: Error found at 'IOSTANDARD = LVCMOS33'.
+GUI-8402 ERROR: Error found at 'PULLTYPE = PULLUP'.
+GUI-8405 ERROR: timer_ext_clear is not the signal of the project.
+GUI-8405 ERROR: timer_ext_tick is not the signal of the project.
+GUI-8405 ERROR: uart_rxd is not the signal of the project.
+GUI-8405 ERROR: uart_txd is not the signal of the project.
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in rtl/Briey.v(8119)
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in rtl/Briey.v(8119)
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in rtl/Briey.v(8119)
+HDL-5007 WARNING: column 1063 exceeds maximum value 1023 in rtl/Briey.v(8119)
